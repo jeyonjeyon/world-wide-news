@@ -1,8 +1,88 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-02 13:50:39 UTC"
+        "last_updated": "2026-12-03 18:07:54 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+            "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168924"
+        },
+        {
+            "headline": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+            "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.&nbsp;",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168923"
+        },
+        {
+            "headline": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+            "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168922"
+        },
+        {
+            "headline": "New plan centres persons with disabilities at heart of aid response",
+            "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability i...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168921"
+        },
+        {
+            "headline": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+            "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168912"
+        },
+        {
+            "headline": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+            "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168920"
+        },
+        {
+            "headline": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+            "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres&nbsp;said on Wednesday, urging the world to act now rather t...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168919"
+        },
+        {
+            "headline": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+            "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council ...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168917"
+        },
+        {
+            "headline": "New West Africa sea tragedy believed to leave more than 100 dead",
+            "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of t...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+        },
+        {
+            "headline": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+            "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168915"
+        },
         {
             "headline": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
             "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent o...",
@@ -82,251 +162,195 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/11/1168900"
-        },
-        {
-            "headline": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-            "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
-        },
-        {
-            "headline": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-            "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displace...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168898"
-        },
-        {
-            "headline": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-            "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168897"
-        },
-        {
-            "headline": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-            "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168890"
-        },
-        {
-            "headline": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-            "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of t...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
-        },
-        {
-            "headline": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-            "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wea...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168892"
-        },
-        {
-            "headline": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-            "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the cas...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
-        },
-        {
-            "headline": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-            "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
-        },
-        {
-            "headline": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-            "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
-        },
-        {
-            "headline": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-            "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a deca...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/11/1168888"
         }
     ],
     "north-america": [
         {
-            "headline": "Deadly attacks and kidnapping risks prompt US warning for historic region",
-            "summary": "Illegal armed groups in Narino, Colombia, attacked power towers, a police substation and a toll booth in November, prompting a U.S. Level 3 travel warning about violence and kidnap...",
+            "headline": "Sotomayor uses ridiculous claims about AR-15s to try and ‘pulverize’ gun rights",
+            "summary": "Supreme Court Justice Sonia Sotomayor&apos;s false AR-15 claims clashed with counsel, who cited surveys showing 90% of owners having the guns for self-defense.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/travel/deadly-attacks-kidnapping-risks-prompt-us-warning-historic-region"
+            "url": "https://www.foxnews.com/opinion/sotomayor-uses-ridiculous-claims-ar-15s-try-pulverize-gun-rights"
         },
         {
-            "headline": "Why Washington is freaking out over a computer chip spy scandal — and what it means for you",
-            "summary": "Jensen Huang faces the Senate Banking Committee Thursday as lawmakers probe whether Nvidia&apos;s AI chips reached China through alleged smuggling.",
+            "headline": "Former Disney CEO was 'furious' at Jimmy Kimmel over handling of Charlie Kirk remarks: book",
+            "summary": "Former Disney CEO Bob Iger was reportedly furious when Jimmy Kimmel planned to double down on his controversial Charlie Kirk comments on his ABC late-night show.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/why-washington-freaking-computer-chip-spy-scandal-means-you"
+            "url": "https://www.foxnews.com/media/former-disney-ceo-furious-jimmy-kimmel-over-handling-charlie-kirk-remarks-book"
         },
         {
-            "headline": "Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
-            "summary": "Washington Attorney General Nick Brown&apos;s office defends Initiative 638 as Alliance Defending Freedom intervenes for female athletes in an ACLU-backed case.",
+            "headline": "Jared Kushner seeks hundreds of millions in defamation suit over 'false' book alleging foreign bribes",
+            "summary": "Jared Kushner&apos;s defamation lawsuit targets a $50 million claim tied to Rex Tillerson&apos;s removal, plus alleged secret bank accounts he calls pure fiction.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/washington-dem-ag-office-defends-handling-girls-sports-law-top-democrats-fought-passage"
+            "url": "https://www.foxnews.com/media/jared-kushner-seeks-hundreds-millions-defamation-suit-false-book-alleging-foreign-bribes"
         },
         {
-            "headline": "Ukrainian commander says Russian missiles hit civilians as Trump pushes for peace",
-            "summary": "Ukraine struck the Kerch Strait Bridge and Russian oil refineries, but a commander told Fox News Digital it would be wrong to underestimate Russia.",
+            "headline": "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
+            "summary": "Kristy Conlon says Royal Caribbean initially denied her request to see security footage after her Savannah firefighter husband Leo Conlon went overboard.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/ukrainian-commander-says-russian-missiles-hitting-civilians-trump-pushes-peace"
+            "url": "https://www.foxnews.com/us/georgia-firefighter-goes-overboard-cruise-ship-balcony-family-trip-leaving-wife-seeking-answers"
         },
         {
-            "headline": "What an American POW taught us about standing up to antisemitism",
-            "summary": "Operation Benjamin honored Johann Kasten at Arlington National Cemetery and unveiled Stars of David for three Jewish American soldiers of World War I.",
+            "headline": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
+            "summary": "Parkland survivor Aalayah Eastmond rallied outside the Supreme Court Wednesday as justices weighed AR-15 bans in Connecticut and Cook County.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/american-pow-taught-us-standing-up-antisemitism"
+            "url": "https://www.foxnews.com/politics/common-use-unusually-dangerous-parkland-survivor-gun-rights-advocates-face-off-supreme-court"
         },
         {
-            "headline": "REP BOB ONDER: We tore down the Berlin Wall. Why are we forgetting what it stood for?",
-            "summary": "The National Churchill Museum in Fulton, Missouri, now a National Historic Landmark, houses a Blitz-bombed London church and a section of the Berlin Wall.",
+            "headline": "Best Sportsbook Promos for Thursday Night Football: Claim $2000+ in Bonuses Ahead of Chiefs vs Rams",
+            "summary": "The best sportsbook promos for Thursday Night Football, with $2,000+ in bonuses from BetMGM, Fanatics, FanDuel, bet365, Hard Rock Bet, ParlayPlay and Betr ahead of Chiefs vs Rams.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/rep-bob-onder-tore-down-berlin-wall-why-forgetting-what-it-stood"
+            "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-thursday-night-football-claim-2000-bonuses-ahead-chiefs-vs-rams"
         },
         {
-            "headline": "Washington Democrats push kids to skip school over bogus girls' sports genital exam claim | Matt Calkins",
-            "summary": "Washington State Democrats urged students to skip class over Initiative 638, claiming it requires genital exams, but the initiative text says otherwise.",
+            "headline": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
+            "summary": "Cato Institute&apos;s David Bier called four killings by illegal aliens in Fairfax County, Virginia, &quot;practically nothing,&quot; sparking outrage among conservatives.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/washington-democrats-push-kids-skip-school-bogus-girls-sports-genital-exam-claim-matt-calkins"
+            "url": "https://www.foxnews.com/politics/illegal-alien-murders-dc-suburb-brushed-off-practically-nothing-cato-institute-director"
         },
         {
-            "headline": "Congress turns up heat on Nvidia as top lawyer faces questions over suspected Chinese spy ties",
-            "summary": "Nvidia General Counsel Tim Teter faces closed-door questioning from House committees over classified information safeguards and PRC access to chips.",
+            "headline": "Tennis star Elina Svitolina was asked if Aryna Sabalenka is a man, brings up genetic testing in wild interview",
+            "summary": "Elina Svitolina sidestepped a blunt question from Dmitry Gordon about Aryna Sabalenka&apos;s gender, pointing to the genetic testing all players must pass.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/congress-turns-heat-nvidia-top-lawyer-faces-questions-suspected-chinese-spy-ties"
+            "url": "https://www.foxnews.com/outkick-sports/tennis-star-elina-svitolina-asked-if-aryna-sabalenka-is-man-brings-up-genetic-testing-wild-interview"
         },
         {
-            "headline": "Mother of slain college hockey player allegedly killed by illegal immigrant vows long fight for justice",
-            "summary": "Guillermo Carmona-Lopez, twice deported, faces 13 charges including manslaughter in the wrong-way crash that killed New Haven hockey player Ryan O&apos;Shea.",
+            "headline": "State drops charges against Penn State fraternity cocaine ringleader suspect as federal prosecutors take over",
+            "summary": "Accused Penn State cocaine ring ringleader Agostino Abbatiello could face life in prison on federal charges as Pennsylvania AG Dave Sunday drops state charges.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/mother-slain-college-hockey-player-allegedly-killed-illegal-immigrant-vows-long-fight-justice"
+            "url": "https://www.foxnews.com/us/state-drops-charges-against-penn-state-fraternity-cocaine-ringleader-suspect-federal-prosecutors-take-over"
         },
         {
-            "headline": "DAN ALBAN: Congress is trying to make getting tax help harder and more expensive",
-            "summary": "Senate Democrats&apos; bill would hand the IRS authority to license tax preparers, requiring up to 18 hours of continuing education a year and new testing.",
+            "headline": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for Chiefs vs Rams on Thursday Night Football",
+            "summary": "ParlayPlay promo code FOXNEWS unlocks a 100% deposit match up to $100 plus a free pick for new users on Chiefs vs Rams on Thursday Night Football.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/dan-alban-congress-trying-make-getting-tax-help-harder-expensive"
+            "url": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-match-free-pick-chiefs-vs-rams-thursday-night-football"
         },
         {
-            "headline": "Red-state AGs plot new legal strategy to challenge Democratic Congress after Texas flips blue",
-            "summary": "West Virginia AG McCuskey says Republican attorneys general will lead fights against the Biden EPA and PBMs as a Democratic Congress takes power.",
+            "headline": "BetMGM Bonus Code FOXNEWS Covers Your First Chiefs vs Rams Bet up to $1500 on Thursday Night Football",
+            "summary": "BetMGM bonus code FOXNEWS covers new users&apos; first Chiefs vs Rams bet up to $1,500 on Thursday Night Football.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/red-state-ags-plot-new-legal-strategy-challenge-democratic-congress-texas-flips-blue"
+            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-chiefs-vs-rams-bet-up-1500-thursday-night-football"
         },
         {
-            "headline": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+            "headline": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k)",
+            "summary": "Nvidia CEO Jensen Huang heads to Capitol Hill as a Wharton professor says November&apos;s $2.2 trillion sell-off is hitting Americans&apos; retirement accounts.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/politics/nvidia-2-2-trillion-wipeout-isnt-just-silicon-valley-crisis-hitting-your-401k"
+        },
+        {
+            "headline": "Joey Chestnut laps the field in stunning beignet-eating contest victory at New Orleans Pelicans game",
+            "summary": "GOAT Joey Chestnut devoured 35 powdered sugar-coated beignets in three minutes at a New Orleans Pelicans game, crushing two big dogs who managed 16.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/outkick-sports/joey-chestnut-laps-field-stunning-beignet-eating-contest-victory-new-orleans-pelicans-game"
+        },
+        {
+            "headline": "Ex-boyfriend charged in mysterious death of Alabama woman found lying in road, lawyer vows exoneration",
+            "summary": "Daryl Alan Rudick Jr. faces manslaughter charges in the death of ex-girlfriend Cayleigh Ann Garmon, but his attorney says he&apos;ll be exonerated.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/us/ex-boyfriend-charged-mysterious-death-alabama-woman-found-lying-road-lawyer-vows-exoneration"
+        },
+        {
+            "headline": "Canadian Museum for Human Rights CEO Isha Khan resigns on heels of polarizing Nakba exhibit",
+            "summary": "Canadian Museum for Human Rights CEO Isha Khan announced her resignation on Thursday, the national museum said in a statement.",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss"
+        },
+        {
+            "headline": "Carney says Canada won't meet 2030 climate targets, will lean on yearly indicators instead",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396?cmp=rss"
+            "url": "https://www.cbc.ca/news/politics/carney-canada-climate-targets-9.7446239?cmp=rss"
         },
         {
-            "headline": "At least 125,000 files stolen from Global Affairs Canada system in cyberattack",
-            "summary": "",
+            "headline": "Globe and Mail says some customer data was taken in a recent breach",
+            "summary": "Personal contact information including phone numbers, email addresses and postal codes were accessed, but not credit card information and passwords.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930?cmp=rss"
+            "url": "https://www.cbc.ca/news/business/globeandmail-hack-reader-9.7446604?cmp=rss"
         },
         {
-            "headline": "5 storylines to watch as PWHL enters its 12-team era",
-            "summary": "Thanks to expansion, the PWHL is bigger than ever and covering more of North America. With a star-studded rookie class, it feels like there's more star power, too. Here are five st...",
+            "headline": "Is Russia deliberately targeting foreign embassies in Ukraine?",
+            "summary": "German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin over a deadly drone strike on Thursday that hit just metres from the German embassy in Kyiv, sayi...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/sports/hockey/pwhl/pwhl-storylines-to-watch-2027-season-9.7439760?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/is-russia-deliberately-targeting-foreign-embassies-in-ukraine-9.7446468?cmp=rss"
         },
         {
-            "headline": "Russian strike on Kharkiv bus station kills 6, wounds 12",
-            "summary": "At least six people were killed and 12 injured in a Russian strike on a bus station in the northeastern Ukrainian city of Kharkiv Wednesday morning, local authorities said.",
+            "headline": "How a roadside convenience store drew one of B.C.’s biggest foreign worker fines",
+            "summary": "Six-figure fines for employers who violate the program used to be almost unheard of, but they’ve become increasingly common in recent months, especially in B.C. CBC News looked int...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/british-columbia/how-a-roadside-convenience-store-drew-one-of-b-c-s-biggest-foreign-worker-fines-9.7444931?cmp=rss"
         },
         {
-            "headline": "When it comes to keeping kids active, Canada gets a D+, new global report card finds",
-            "summary": "Canada is not getting a passing grade for its efforts in getting kids and youth engaged in physical activity and play, according to a new global report card — and experts say it’s ...",
+            "headline": "Murder charges laid against Calgary couple accused of storing woman's body parts in containers",
+            "summary": "Murder charges have been laid against a Calgary couple accused of storing body parts of a dismembered woman in their northeast home where they lived with their children.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/health/canada-youth-physical-activity-report-card-9.7444002?cmp=rss"
-        },
-        {
-            "headline": "The U.S. has a plan to fast-track big projects. Here's how it compares with Canada's",
-            "summary": "",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/world/trump-congress-project-approvals-us-canada-9.7442463?cmp=rss"
-        },
-        {
-            "headline": "What’s fuelling the ‘huge increase’ in illegal tobacco industry within Canada",
-            "summary": "Police in Ontario say they’re making it a priority to snuff out the growing illegal tobacco market that’s linked to trafficking, guns and violence within organized crime groups. Th...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/windsor/illegal-tobacco-industry-canada-9.7442379?cmp=rss"
-        },
-        {
-            "headline": "New 'Chonk Finder' app maps neighbourhood cats in cities around the world",
-            "summary": "Chonk Finder launched in B.C. in August to help people find cats in their area. It’s grown to document over 5,000 cats, in 900 cities around the world — including lions in Africa.",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/british-columbia/chonk-finder-cat-app-victoria-b-c-9.7439828?cmp=rss"
-        },
-        {
-            "headline": "Major League Baseball locks out players amid battle over salary cap proposal",
-            "summary": "A lockout began in Major League Baseball (MLB) early Wednesday amid a contentious owner-led push to establish a salary cap in the multibillion-dollar sport, which the game's player...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/sports/baseball/mlb/mlb-players-lockout-9.7443819?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/calgary/michael-helen-lee-rachel-victim-murder-skyview-ranch-9.7446344?cmp=rss"
         }
     ],
     "latin-america": [
+        {
+            "headline": "Mercosur beef producers and meatpackers reject Macron's criticism of Brazilian beef",
+            "summary": "\n\t   \t      \n\t         The Mercosur Meat Forum has rejected French President Emmanuel Macron's description of Brazilian beef as \"doped\" and the EU's restrictions on animal-product ...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/03/mercosur-beef-producers-and-meatpackers-reject-macron-s-criticism-of-brazilian-beef?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+            "headline": "Brazil threatens to negotiate with Canada outside Mercosur if Argentina and Uruguay go it alone",
+            "summary": "\n\t   \t      \n\t         Brazil is prepared to negotiate a trade deal with Canada on its own if Argentina and Uruguay keep pursuing agreements outside Mercosur, senior Brazilian pres...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/03/brazil-threatens-to-negotiate-with-canada-outside-mercosur-if-argentina-and-uruguay-go-it-alone?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+            "headline": "Deportation flight with Chileans, Argentines and Brazilians stranded in Bogotá and returned to US",
+            "summary": "\n\t   \t      \n\t         A US Immigration and Customs Enforcement (ICE) deportation flight carrying some 130 migrants, including around 50 Chileans as well as Brazilians, Colombians ...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/02/deportation-flight-with-chileans-argentines-and-brazilians-stranded-in-bogota-and-returned-to-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
         {
             "headline": "Argentina's sovereignty bill returns to the lower house on December 16, still without full agreement",
             "summary": "\n\t   \t      \n\t         The Argentine government is negotiating with allied and moderate blocs in the Chamber of Deputies for a session on Wednesday, December 16, at which the Natio...",
@@ -342,25 +366,17 @@
                 "mercopress.com"
             ],
             "url": "https://en.mercopress.com/2026/12/02/chile-denies-falklands-aircraft-violated-argentine-airspace-it-flew-via-cape-horn?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Milei launches three-volume book and says he leads \"the best government in history\"",
-            "summary": "\n\t   \t      \n\t         Argentine President Javier Milei on Monday presented his new book in Buenos Aires, Morality as State Policy, a three-volume work bringing together his speech...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Argentina says Falklands government aircraft violated its airspace on Punta Arenas flight",
-            "summary": "\n\t   \t      \n\t         The Argentine government has said a flight between the Chilean city of Punta Arenas and the Falklands violated its airspace by operating without an accepted ...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/01/argentina-says-falklands-government-aircraft-violated-its-airspace-on-punta-arenas-flight?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
         }
     ],
     "east-asia": [
+        {
+            "headline": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+            "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "North Korea and China pledged closer ties in Kim's first state visit",
             "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
@@ -386,14 +402,6 @@
             "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-            "summary": "The man said he targeted the woman so that he would receive the death penalty.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "US issues rare warning over risks of doing business in China",
             "summary": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
             "sources": [
@@ -410,22 +418,6 @@
             "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
-            "summary": "Muhammad Zeeshan Ali is the first foreigner to join a Chinese crewed space mission",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/cxdd1r38lz7do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Blaze at Hong Kong warehouse triggers probe and inspections",
-            "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
             "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
             "sources": [
@@ -436,23 +428,87 @@
     ],
     "south-asia": [
         {
-            "headline": "Child Protection Unit issues show-cause notice to Diljit Dosanjh’s concert organisers over alcohol- and opium-themed songs",
-            "summary": "The notice, dated November 30, was issued to the organisers of the concert, held as part of Mr. Dosanjh’s RuPay Aura India Tour.",
+            "headline": "Delimitation Bills: Rahul Gandhi alleges ₹1,000-crore deal to secure the numbers",
+            "summary": "Congress leader questions media narrative that he failed to hold the INDIA bloc together, asks if it was being used to justify the ‘criminality’ of bribing and threatening MPs",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/karnataka/child-protection-unit-issues-show-cause-notice-to-diljit-dosanjhs-concert-organisers-over-alcohol-and-opium-themed-songs/article71768260.ece"
+            "url": "https://www.thehindu.com/news/national/rahul-gandhi-press-meet-on-delimitation-bills-passing-in-delhi-on-december-3-2026/article71773391.ece"
         },
         {
-            "headline": "Neha Bora re-elected as national president of AISA",
-            "summary": "The 11th All-India AISA conference, which was held in Nagpur over two days, was attended by 400 delegates and concluded with a resolve to battle fascism, the statement from AISA sa...",
+            "headline": "INS Dega in Visakhapatnam to be home for Rafale Marine fighter jets",
+            "summary": "The fighter squadron will operate from India’s indigenous aircraft carrier INS Vikrant, which will have a dedicated base in Visakhaptnam, says ENC chief Vice Admiral Sanjay Bhalla",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/cities/Delhi/neha-bora-re-elected-as-national-president-of-aisa/article71768901.ece"
+            "url": "https://www.thehindu.com/news/national/ins-dega-in-visakhapatnam-to-be-home-for-rafale-marine-fighter-jets/article71773081.ece"
+        },
+        {
+            "headline": "Why should Tamil people trust Congress led by Rahul Gandhi, who is known for betrayal?: Stalin",
+            "summary": "Stalin says the DMK’s support to the Delimitation Bill was not for any personal or political gain, unlike the Congress, which walked out of the DMK alliance for ministerial berths....",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/why-should-tamil-people-trust-congress-led-by-rahul-gandhi-who-is-known-for-betrayal-stalin/article71774307.ece"
+        },
+        {
+            "headline": "World heading for long period of ‘unstable equilibrium’: Jaishankar",
+            "summary": "Countries ‘don’t necessarily have to be equal in the world of technology’, the External Affairs Minister says in an address at an event in New Delhi; he adds that countries need to...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/world-heading-for-long-period-of-unstable-equilibrium-jaishankar/article71774321.ece"
+        },
+        {
+            "headline": "108-day India Biennale to kick off on December 4 in national capital",
+            "summary": "The Partition exhibition will include stories of people who lived as refugees in the Old Fort in the post-independence years",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/108-day-india-biennale-to-kick-off-on-december-4-in-national-capital/article71774148.ece"
+        },
+        {
+            "headline": "Vizhinjam International Seaport marks two years of commercial operation",
+            "summary": "Emerging as a key transshipment hub in the maritime network, the port has become the fastest port in India to surpass its designed annual capacity of 1 million TEUs, achieving the ...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/vizhinjam-international-seaport-marks-two-years-of-commercial-operation/article71773710.ece"
+        },
+        {
+            "headline": "‘Henna: Rituals, Aesthetic and Social Practices’ makes it to UNESCO Intangible Heritage List",
+            "summary": "It was a multinational submission by India along with 16 other countries, including the UAE, Saudi Arabia and Egypt, and the decision was taken during the 21st session of UNESCO’s ...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/henna-rituals-aesthetic-and-social-practices-makes-it-to-unesco-intangible-heritage-list/article71774135.ece"
         }
     ],
     "europe": [
+        {
+            "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+            "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Rubio warns Ukraine war risks spreading into other countries",
+            "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+            "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
             "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
@@ -486,36 +542,12 @@
             "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Russia strikes key Ukrainian bridge in major daytime attack",
-            "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
             "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Russian tourist killed in South Africa hippo attack",
-            "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-            "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "What Spain's election means for Europe",
@@ -550,6 +582,14 @@
             "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Explained: The Channel Islands and the EU",
+            "summary": "What does the UK's new EU deal mean for the Channel Islands?",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
             "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
             "sources": [
@@ -558,63 +598,79 @@
             "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
-            "summary": "A massive Ukrainian attack killed at least three people in the Russian border region of Bryansk overnight when a drone hit a civilian vehicle, authorities said Wednesday. In Ukrain...",
+            "headline": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+            "summary": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows bo...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
+            "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
         },
         {
-            "headline": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-            "summary": "US envoy Jared Kushner said on Tuesday that talks with European and Ukrainian officials had made “very, very positive progress” towards ending Russia’s war in Ukraine. His remarks ...",
+            "headline": "EU ban on sexual deepfakes comes into effect after Grok scandal over AI nudes",
+            "summary": "An EU ban on AI tools that allow users to create sexual deepfakes without consent came into force Wednesday, as regulators pressed Apple, Google and Metl a to explain how they keep...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
+            "url": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes"
         },
         {
-            "headline": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
-            "summary": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia durin...",
+            "headline": "FRANCE 24 turns 20: InfoMigrants, migration news to counter misinformation",
+            "summary": "Created in 2017 to combat misinformation and rumours surrounding migration journeys, the InfoMigrants website occupies a unique position within FRANCE 24 and France Médias Monde. W...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
+            "url": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation"
         },
         {
-            "headline": "Families say farewell as Estonia shuts its border with Russia",
-            "summary": "Estonia on Monday closed its border with Russia for at least six months over an alleged Moscow-orchestrated sabotage attempt. Families living on either side of the border – which w...",
+            "headline": "Ukraine: Projectile damages National Opera and German embassy in Kyiv",
+            "summary": "Russia launched a series of brazen daytime attacks on central Kyiv on Wednesday, damaging the German embassy and the Ukrainian National Opera. A member of the Opera's orchestra and...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia"
+            "url": "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv"
         },
         {
-            "headline": "Defence: EU deploys its financial power",
-            "summary": "As Europe accelerates its rearmament, the EU is helping with many financial instruments: Romania, for instance, has requested €16.7 billion in EU defence funding from the huge €150...",
+            "headline": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
+            "summary": "PRESS REVIEW – Thursday, December 3: In a shock move, Norway's ruling party ousts the chair of the Nobel Peace Prize Committee. The move is the first in the committee's history and...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/video/20261201-defence-eu-deploys-its-financial-power"
+            "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair"
         },
         {
-            "headline": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
-            "summary": "Western allies will ​consider stepping up boarding operations ​and inspections at sea to disrupt Moscow's \"shadow fleet\" of oil tankers, according to ​a note ‌prepared for a ⁠minis...",
+            "headline": "Russian strike kills four in Kyiv as Ukraine launches massive drone attack",
+            "summary": "A Russian strike on Ukraine's capital Kyiv killed four people Thursday, the city's Mayor Vitali Klitschko said. Russia shot down some 918 drones fired by Ukraine overnight, the cou...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes"
-        },
-        {
-            "headline": "Vox repatriation scheme may create tension in Spain's PP coalition talks, expert says",
-            "summary": "Negotiations are around the corner for Spain's centre-right Popular Party and far-right Vox. Immigration and tighter border controls are seen as dominating the talks: while Vox is ...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says"
+            "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
         }
     ],
     "middle-east": [
+        {
+            "headline": "Race to form new Israeli governing coalition hit by ultimatum",
+            "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+            "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+            "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
             "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
@@ -750,48 +806,32 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cqz0ve94ygpjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "The bitter row over military service that could shape Israel's future",
-            "summary": "The ultra-Orthodox community is resisting being drafted into the Israeli army. But will they now bring down the Netanyahu government?",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmvg7w0x742do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "How Arab parties could hold critical balance of power in Israeli election",
-            "summary": "Disaffection has often driven down turnout among Arab Israelis, but there is a strong push to get rid of the right-wing governing coalition.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cx8dzrp768j8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Israel's far right find fertile ground among first-time voters",
-            "summary": "More than half a million young people will cast their ballots in Israel next week - and they could make all the difference.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmvg632xgndeo?at_medium=RSS&at_campaign=rss"
         }
     ],
     "africa": [
         {
-            "headline": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-            "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+            "headline": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+            "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "New Ghana banknote to be changed after complaints it featured wrong sister",
-            "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
+            "headline": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+            "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+            "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -826,12 +866,20 @@
             "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Morocco and Senegal face off again at African football awards",
-            "summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
+            "headline": "Hakimi and Temwa Chawinga named African players of the year",
+            "summary": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Kenya part company with McCarthy seven months before Afcon",
+            "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "France beat Springboks to win Nations Championship in all-time classic",
@@ -858,14 +906,6 @@
             "url": "https://www.bbc.co.uk/sport/football/articles/crn80y2l1404o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Senegal and Morocco lead Afcon qualifiers but Tunisia protest",
-            "summary": "Senegal, Cameroon and Morocco qualify for the 2027 Africa Cup of Nations, but Nigeria are in trouble, and struggling Tunisia fail with an impassioned penalty protest.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/sport/football/articles/c5evrgrvw1ezo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "Footage shows derailed carriages after fatal train crash in Egypt",
             "summary": "At least seven people died when two trains collided, causing several carriages to derail and fall down an embankment.",
             "sources": [
@@ -882,36 +922,44 @@
             "url": "https://www.bbc.co.uk/news/videos/cj75pkypyw3zo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Africa: All of Africa Today - December 2, 2026",
-            "summary": "[allAfrica] Nigeria's Electoral Body to Delete 2.4 Million Invalid Voter Entries",
+            "headline": "Africa: All of Africa Today - December 3, 2026",
+            "summary": "[allAfrica] Sudan Welcomes UAE Withdrawal From the Quad",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612020197.html"
+            "url": "https://allafrica.com/stories/202612030179.html"
         },
         {
-            "headline": "East Africa: The Songs That Made Chameleone",
-            "summary": "[Nile Post] Kipe Kipe Kipe! If anyone could not sing along to Jose Chameleone's Kipepeo in 2005, they were probably not alive in Uganda.",
+            "headline": "Nigeria: Nigerian Army Promotes Top Generals Including Those Leading Boko Haram War",
+            "summary": "[Premium Times] The approval, conveyed in a statement by army spokesperson Appolonia Anele on 3 December, comprises the promotion of 45 brigadier generals to major general and 53 c...",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612020195.html"
+            "url": "https://allafrica.com/stories/202612030366.html"
         },
         {
-            "headline": "Nigeria: Tracking Tinubu's Security Commitments As His Campaign Returns to Katsina",
-            "summary": "[Premium Times] Nearly four years after Mr Tinubu promised to defeat terrorists and support victims of insecurity in Katsina, his campaign returns amid reported security gains, con...",
+            "headline": "South Africa: DNA Team Called in After 122 Bodies Found in Cape Town",
+            "summary": "[Scrolla] Police found 112 bodies at a storage facility in Kraaifontein and 10 in shallow graves. By Wednesday, 30 people had been identified.   Police are investigating four fraud...",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612020186.html"
+            "url": "https://allafrica.com/stories/202612030180.html"
         },
         {
-            "headline": "Africa: Ethiopia PM Abiy Praises Philanthropist Warren Buffett's Generosity",
-            "summary": "[allAfrica] Ethiopia's Prime Minister Abiy Ahmed has offered his condolences to the family, friends, and colleagues of American philanthropist Warren Buffett following his death on...",
+            "headline": "Somalia: African Union Brokers Deal to Resume Flights After Deadly Clash in Central Somalia",
+            "summary": "[Shabelle] Beledweyne, Somalia -- An African Union delegation reached an agreement Wednesday with traditional elders and federal lawmakers to resume United Nations and military sup...",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612020165.html"
+            "url": "https://allafrica.com/stories/202612030174.html"
+        },
+        {
+            "headline": "Africa: Hakimi Retains African Player of the Year Award",
+            "summary": "[New Times] Morocco and Paris Saint-Germain defender Achraf Hakimi has been named 2026 CAF Men's Player of the Year 2026, retaining the prestigious award for the second time in a r...",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202612030162.html"
         },
         {
             "headline": "Africa: African Development Bank and UN Deepen Partnership for Africa's Development",
@@ -920,32 +968,32 @@
                 "allafrica.com"
             ],
             "url": "https://allafrica.com/stories/202612010072.html"
-        },
-        {
-            "headline": "Ghana: Why Ghana Must Choose Rail Over National Airline",
-            "summary": "[Ghanaian Times] ACCRA is suffocating. Every morning and evening, thousands of Ghanaians lose hours of their lives sitting in traffic that crawls below 20 kilometres per hour on ma...",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612020099.html"
-        },
-        {
-            "headline": "Malawi: 'We Have the Talent, But We Need to Invest in It'",
-            "summary": "[allAfrica] Lilongwe, Malawi -- The shortage of specialist surgeons in Africa is not necessarily a shortage of medical talent, but rather a lack of resources, training opportunitie...",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612020048.html"
         }
     ],
     "oceania": [
         {
-            "headline": "Australia players are one room together - Head",
-            "summary": "Australia batter Travis Head hopes \"the cricket can do the talking\" when the Test series against New Zealand starts next week amid the sandpaper fallout.",
+            "headline": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+            "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/sport/cricket/articles/ck9q818d85n5o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Australian soldier awarded highest military honour for 'acts of gallantry' in Afghanistan",
+            "summary": "David Hore ran to the aid of a wounded colleague while under intense fire during a battle in 2010.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmvg2k2jv82vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Australia win T20 marked by two spectacular collapses",
+            "summary": "Australia seal a consolation victory in the fifth T20 against England in a match dominated by two spectacular batting collapses.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Greens become official opposition in Australian state for first time",
@@ -978,22 +1026,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cv62p5zln244o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Harry Styles fan injured after falling from balcony at Melbourne concert",
-            "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-            "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
@@ -1066,6 +1098,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/videos/crlykkvzkjq8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "New Zealand to lead negotiations for United Arab Emirates bid to join CPTPP",
+            "summary": "Chairing the working group gives NZ a key role in negotiations, Trade Minister Todd McClay said.",
+            "sources": [
+                "rnz.co.nz"
+            ],
+            "url": "https://www.rnz.co.nz/news/political/2985054/new-zealand-to-lead-negotiations-for-united-arab-emirates-bid-to-join-cptpp"
         }
     ]
 }
