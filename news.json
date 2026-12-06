@@ -1,8 +1,24 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-06 01:39:55 UTC"
+        "last_updated": "2026-12-06 13:23:54 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+            "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warne...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
+        },
+        {
+            "headline": "‘Paralysed’ Security Council stalls UN chief election",
+            "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
+        },
         {
             "headline": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
             "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant aga...",
@@ -146,22 +162,6 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/12/1168913"
-        },
-        {
-            "headline": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-            "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on an...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168914"
-        },
-        {
-            "headline": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-            "summary": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicroppi...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1168911"
         }
     ],
     "north-america": [
@@ -174,124 +174,132 @@
             "url": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
         },
         {
-            "headline": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
-            "summary": "National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children&apos;s National Hospital.",
+            "headline": "GOP leader, 28, takes on the affordability crisis threatening Gen Z's American dream",
+            "summary": "South Dakota Republican state Sen. Amber Hulse says her party&apos;s messaging to young voters is &quot;awful&quot; and urges action on homeownership and affordability.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests"
+            "url": "https://www.foxnews.com/politics/gop-leader-28-affordability-crisis-threatening-gen-zs-american-dream"
         },
         {
-            "headline": "Best Sportsbook Promos for Israel Adesanya vs Roman Kopylov: Claim $2000+ in Bonuses",
-            "summary": "The best sportsbook promos for Israel Adesanya vs Roman Kopylov, with $2,000+ in bonuses from BetMGM, Fanatics, FanDuel, Hard Rock Bet, bet365, Underdog and Betr.",
+            "headline": "Advent asks us to wait with our eyes open for a peace that leaves no one out",
+            "summary": "Advent hope meets hard reality in Ukraine, where air raid sirens and displaced families reveal why peace declarations so often leave the suffering out.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-israel-adesanya-vs-roman-kopylov-claim-2000-bonuses"
+            "url": "https://www.foxnews.com/opinion/advent-asks-us-wait-eyes-open-peace-leaves-no-one-out"
         },
         {
-            "headline": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-            "summary": "Roughly 10,000 protesters marched over the Brooklyn Bridge chanting &quot;Where is Mamdani?&quot; after chef Jie Cai &quot;Jacky&quot; Liang died following a subway beating.",
+            "headline": "John Wayne’s son says dad’s ‘timeless’ values still inspire Americans nearly 50 years after his death",
+            "summary": "Ethan Wayne says his father&apos;s &quot;timeless&quot; values of courage, grit and self-reliance will outlast the Orange County board&apos;s vote to rename John Wayne Airport.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death"
+            "url": "https://www.foxnews.com/entertainment/john-wayne-son-says-dad-timeless-values-still-inspire-americans-nearly-50-years-after-death"
         },
         {
-            "headline": "BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for Israel Adesanya vs Roman Kopylov",
-            "summary": "BetMGM bonus code FOXNEWS gives new users up to $1,500 in First Bet Cover for Israel Adesanya vs Roman Kopylov at UFC Fight Night in Riyadh.",
+            "headline": "Trump’s former casino town didn’t buy into ‘defund the police,’ betting on ex-cons to fight crime 5 years on",
+            "summary": "Atlantic City, N.J. Mayor Marty Small defends hiring former convicts for One Neighborhood Evolution, pointing to declining crime and clearance rates.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-israel-adesanya-vs-roman-kopylov"
+            "url": "https://www.foxnews.com/politics/trumps-former-casino-town-didnt-buy-defund-police-betting-ex-cons-fight-crime-5-years"
         },
         {
-            "headline": "BetMGM Bonus Code FOXNEWS: Cover Your First Texas vs Georgia Bet up to $1500 on Conference Championship Saturd",
-            "summary": "BetMGM bonus code FOXNEWS covers new users&apos; first Texas vs Georgia bet up to $1,500 in the SEC Championship Game on conference championship Saturday.",
+            "headline": "NFL Week 13 Sunday Best Bets and Props: Five plays led by a home dog in Cleveland",
+            "summary": "NFL Week 13 Sunday picks and props: Browns +7, Bijan Robinson receiving yards, Josh Jacobs rushing yards, Rome Odunze TD and a Vikings under.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-texas-vs-georgia-bet-up-1500-conference-championship-saturd"
+            "url": "https://www.foxnews.com/outkick-betting/nfl-week-13-sunday-best-bets-props-five-plays-home-dog-cleveland"
         },
         {
-            "headline": "Betr Promo Code FOXNEWS Unlocks a $200 Bonus for Texas vs Georgia Plus 4x Free Picks to Use on Any Championshi",
-            "summary": "Betr promo code FOXNEWS unlocks a $200 bonus for Texas vs Georgia plus four free picks to use on any conference championship game Saturday.",
+            "headline": "NFL touchdown scorer picks target Emeka Egbuka, Khalil Shakir, Kyle Pitts and Travis Etienne Jr.",
+            "summary": "NFL touchdown scorer picks for today&apos;s slate target Emeka Egbuka, Khalil Shakir, Kyle Pitts, and Travis Etienne Jr., plus a four-leg parlay at +9491.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-200-bonus-texas-vs-georgia-plus-4x-free-picks-use-any-championshibetr-promo-code-foxnews-unlocks-a-200-bonus-for-texas-vs-georgia-plus-4x-free-picks-to-use-on-any-cham"
+            "url": "https://www.foxnews.com/outkick-betting/nfl-touchdown-scorer-picks-target-emeka-egbuka-khalil-shakir-kyle-pitts-travis-etienne-jr"
         },
         {
-            "headline": "Fanatics Sportsbook Promo Code FOXNEWS: Claim up to $1000 in FanCash When Betting on Texas vs Georgia",
-            "summary": "Fanatics Sportsbook promo code FOXNEWS lets new users claim up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, on Texas vs Georgia.",
+            "headline": "Netanyahu rival looks to secure leadership in final hours before deadline",
+            "summary": "Gadi Eisenkot sits at just 47 Knesset seats with hours left before Sunday&apos;s deadline, courting Haredi and Arab parties to oust Benjamin Netanyahu.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-up-1000-fancash-when-betting-texas-vs-georgia"
+            "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline"
         },
         {
-            "headline": "FanDuel Promo Code: Bet $5, Get $200 on Wake Forest vs Miami, Texas vs Georgia, or Indiana vs UCLA",
-            "summary": "No FanDuel promo code needed. Bet $5 once on Wake Forest vs Miami, Texas vs Georgia or Indiana vs UCLA and get $20 in bonus bets daily for 10 days.",
+            "headline": "California citrus quarantine grows as 'destructive' disease discovered in new area",
+            "summary": "A Southern California citrus quarantine expanded after a Riverside County tree tested positive for huanglongbing, spread by the Asian citrus psyllid.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/fanduel-promo-code-bet-5-get-200-wake-forest-vs-miami-texas-vs-georgia-indiana-vs-ucla"
+            "url": "https://www.foxnews.com/lifestyle/california-citrus-quarantine-grows-destructive-disease-discovered-new-area"
         },
         {
-            "headline": "Two in custody after Minnesota police chief shot, killed confronting suspects allegedly breaking into his car",
-            "summary": "Elko New Market Chief Craig Bell was shot and killed confronting a suspect in an attempted Minneapolis motor vehicle theft, with two suspects in custody.",
+            "headline": "Fast food chains’ foreign burger-flipper hiring spree boxes out American labor: expert",
+            "summary": "DOL data reviewed by Fox News Digital shows a Dairy Queen franchisee filed 142 PERM applications for EB-3 green card workers, and 70 expired unfilled.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/two-custody-minnesota-police-chief-shot-killed-confronting-suspects-allegedly-breaking-into-car"
+            "url": "https://www.foxnews.com/politics/fast-food-chains-foreign-burger-flipper-hiring-spree-boxes-out-american-labor-expert"
         },
         {
-            "headline": "BetMGM Bonus Code FOXNEWS Unlocks $1500 First Bet Cover for Wake Forest vs Miami",
-            "summary": "BetMGM bonus code FOXNEWS unlocks up to $1,500 in First Bet Cover for new users on Wake Forest vs Miami in the ACC Championship Game.",
+            "headline": "Anti-aging trend has wealthy elites ‘washing’ their blood, but doctors warn of limits",
+            "summary": "A therapeutic plasma exchange promises to flush toxins, cholesterol and inflammation from the blood, but the treatment can cost up to $10,000.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-unlocks-1500-first-bet-cover-wake-forest-vs-miami"
+            "url": "https://www.foxnews.com/health/anti-aging-trend-wealthy-elites-washing-blood-doctors-warn-limits"
         },
         {
-            "headline": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks for Wake Forest vs Miami, Any Other Championship G",
-            "summary": "Betr promo code FOXNEWS gives new users a $200 bonus and four free picks for Wake Forest vs Miami and any other conference championship game Saturday.",
+            "headline": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+            "summary": "Senate Democratic Leader Chuck Schumer will announce Sunday he won&apos;t seek re-election in 2028, ending a nearly half-century career on Capitol Hill.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-200-bonus-4x-free-picks-wake-forest-vs-miami-any-other-championship-g"
+            "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"
         },
         {
-            "headline": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Wake Forest vs Miami",
-            "summary": "Meta description: Fanatics Sportsbook promo code FOXNEWS gives new users up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, ahead of Wake Forest vs Miami.",
+            "headline": "Online cult allegedly pushed 14-year-old girl to suicide as social media tests put teens in danger: therapist",
+            "summary": "Brynlee Jo Stempa&apos;s death was ruled a homicide after investigators tied the Fort Wayne teen&apos;s suicide to a Discord extortion plot by an online cult.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-ahead-wake-forest-vs-miami"
+            "url": "https://www.foxnews.com/us/online-cult-allegedly-pushed-14-year-old-girl-suicide-social-media-tests-put-teens-danger-therapist"
         },
         {
-            "headline": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
-            "summary": "Fiona the hippo was honored at Washington Park in Cincinnati as fans and city leaders gathered to celebrate the Nile hippo who died after swallowing a hat.",
+            "headline": "Jensen Huang's affair ignited DC firestorm. But who is the Chinese exec at the heart of Nvidia's spy scandal?",
+            "summary": "Jensen Huang told Congress he never suspected Alice Huang of being a Chinese intelligence asset, as investigators probe Megaspeed over chip exports.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/crowds-gather-cincinnati-honor-fiona-hippopotamus-habitat-safety-changes"
+            "url": "https://www.foxnews.com/politics/jensen-huangs-affair-ignited-dc-firestorm-who-chinese-exec-heart-nvidias-spy-scandal"
         },
         {
-            "headline": "Eva Longoria shows off toned figure in bikini photos from Dominican Republic trip",
-            "summary": "Eva Longoria stunned in a green string bikini as the &quot;Desperate Housewives&quot; star shared photos from her Dominican Republic vacation with son Santiago.",
+            "headline": "Prevent blood sugar spikes and high cholesterol with heart-healthiest breakfast picks from cardiologists",
+            "summary": "Beginning the day with overnight oats, Greek yogurt and chia seeds supports heart health, while eating bacon and sausage can raise blood pressure, experts say.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/entertainment/eva-longoria-shows-toned-figure-bikini-photos-dominican-republic-trip"
+            "url": "https://www.foxnews.com/food-drink/prevent-blood-sugar-spikes-high-cholesterol-heart-healthiest-breakfast-picks-from-cardiologists"
         },
         {
-            "headline": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-            "summary": "",
+            "headline": "American Culture Quiz: Test yourself on midnight munchies and tipping traditions",
+            "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of midnight munchies, tipping traditions and more.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-midnight-munchies-tipping-traditions"
+        },
+        {
+            "headline": "Could tear gas be harming women's reproductive health?",
+            "summary": "French police use CS gas to disperse demonstrations, releasing an aerosol that can spread over large areas. Typical symptoms of exposure to CS gas include irritated eyes, nose and ...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/tear-gas-reproductive-health-issues-france-protests-9.7442630?cmp=rss"
         },
         {
             "headline": "'It's surreal': B.C. man survives crocodile attack in Mexico",
@@ -302,28 +310,20 @@
             "url": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700?cmp=rss"
         },
         {
-            "headline": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
-            "summary": "<img src='https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3B' alt='Western Premiers C...",
+            "headline": "'A dreadful thing': Rare audio tells of horrors witnessed in Halifax Explosion",
+            "summary": "Minnie Augusta Tupper Leitch was lecturing to a classroom in 1964 about her Nova Scotia upbringing when she deviated to talking about the Halifax Explosion. For the next 10 minutes...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-eyewitness-minnie-augusta-tupper-leitch-audio-9.7444742?cmp=rss"
         },
         {
-            "headline": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
-            "summary": "For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991...",
+            "headline": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
+            "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss"
-        },
-        {
-            "headline": "Why more businesses are offering seniors' deals to people aged 50-plus",
-            "summary": "Seems like seniors' discounts and specials are everywhere these days. But you may have noticed a change in who exactly they are targeting. When did 50 become a senior?",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190?cmp=rss"
+            "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss"
         }
     ],
     "latin-america": [
@@ -428,12 +428,36 @@
     ],
     "south-asia": [
         {
-            "headline": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
-            "summary": "Over 30 years ago, the Indian Constitution was amended to ensure women were represented in village governance. Maharashtra soon reserved 50% of seats at the panchayat level for wom...",
+            "headline": "Pawan hails decision to release ₹125 silver coin in memory of Potti Sriramulu",
+            "summary": "It is a befitting tribute to the supreme sacrifice made by the great leader for the formation of India’s first linguistic State, says the Deputy Chief Minister",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece"
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-hails-decision-to-release-125-silver-coin-in-memory-of-potti-sriramulu/article71783736.ece"
+        },
+        {
+            "headline": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+            "summary": "The green ammonia project would be the first of its kind being built by an oil-marketing company.",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece"
+        },
+        {
+            "headline": "AILU advocates protest alleged egg attack on Prakash Raj’s car",
+            "summary": "The advocates take out a rally with ‘Save Democracy - Save India’ slogans in Kothagudem",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/telangana/ailu-advocates-protest-alleged-egg-attack-on-prakash-rajs-car/article71783472.ece"
+        },
+        {
+            "headline": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
+            "summary": "The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece"
         }
     ],
     "europe": [
@@ -558,47 +582,55 @@
             "url": "https://www.bbc.co.uk/news/videos/cm2d9z8w6r6jo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
-            "summary": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia...",
+            "headline": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+            "summary": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dism...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve"
+            "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm"
         },
         {
-            "headline": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
-            "summary": "French foreign minister Jean-Noël Barrot on Saturday said that Paris will halve the number of tourist visas issued to Russian nationals. European partners have warned of the risk o...",
+            "headline": "France to halve number of tourist visas to Russians says officials",
+            "summary": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturda...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+            "url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials"
         },
         {
-            "headline": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
-            "summary": "Europe is once again urging Russia to the negotiation table to end the war in Ukraine. This comes after a transcript in Japanese surfaced this week of an ​alleged conversation betw...",
+            "headline": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+            "summary": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest.",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy"
+            "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe"
         },
         {
-            "headline": "MI6 chief warns of AI's 'catastrophic risks', urges collective action over 'peril'",
-            "summary": "In a rare public speech in Doha, Britain's spy chief warned of a coming period of cyber disruption and potentially catastrophic AI-enabled weapons risks, while accusing Russia of e...",
+            "headline": "France's Le Pen meets Meloni with eye on new European alliances",
+            "summary": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory.",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril"
+            "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances"
         },
         {
-            "headline": "French-British military exercises in Estonia test NATO's readiness for Russian attack",
-            "summary": "NATO members France and the UK took part in military exercises in Estonia on Saturday, simulating a Russian attack that local authorities say is highly plausible. It comes days aft...",
+            "headline": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
+            "summary": "FRANCE 24 looks back at some of the week’s most striking images, from Spain's lurch to the right in a snap election that ended the Pedro Sanchez era to Nvidia boss Jensen Huang's g...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/is-nato-ready-for-a-russian-attack-on-estonia-military-exercises-on-the-border"
+            "url": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level"
         }
     ],
     "middle-east": [
+        {
+            "headline": "Hamas military chief killed in overnight Gaza strike",
+            "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
             "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
@@ -646,14 +678,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Inside a West Bank church set on fire by Israeli extremists",
-            "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
@@ -704,22 +728,6 @@
             "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-            "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-            "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "Desperate appeals from women on death row in Iran after protests",
             "summary": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
             "sources": [
@@ -758,9 +766,33 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Israel's election deadlock is a sign of the country's deep divisions",
+            "summary": "The election was a celebration of democracy in some ways - but it has left Israel with no clear path to a new government, writes James Landale.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqz0ve94ygpjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "The bitter row over military service that could shape Israel's future",
+            "summary": "The ultra-Orthodox community is resisting being drafted into the Israeli army. But will they now bring down the Netanyahu government?",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmvg7w0x742do?at_medium=RSS&at_campaign=rss"
         }
     ],
     "africa": [
+        {
+            "headline": "'Cutting contact with my family was devastating, but I found peace'",
+            "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
             "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
@@ -786,20 +818,20 @@
             "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-            "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
             "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+            "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -912,17 +944,25 @@
                 "allafrica.com"
             ],
             "url": "https://allafrica.com/stories/202612010304.html"
-        },
-        {
-            "headline": "Malawi: What It Will Take to Close Africa's Gender Gap in Surgery",
-            "summary": "[allAfrica] Lilongwe, Malawi -- In much of Africa, a surgeon is a rare sight. A woman surgeon is rarer still.",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612040397.html"
         }
     ],
     "oceania": [
+        {
+            "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Surfer dies in shark attack in eastern Australia",
+            "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Australian among eight killed in militant attack on Pakistan mine",
             "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -954,14 +994,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cmvg2k2jv82vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Australia win T20 marked by two spectacular collapses",
-            "summary": "Australia seal a consolation victory in the fifth T20 against England in a match dominated by two spectacular batting collapses.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Greens become official opposition in Australian state for first time",
