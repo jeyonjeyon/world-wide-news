@@ -1,8 +1,56 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-10 02:57:19 UTC"
+        "last_updated": "2026-12-10 19:37:02 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+            "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+            "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+            "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Kenya's capital risks running out of water by April 2027 if rains fail",
+            "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+            "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Elephants join search for Indian tiger on the loose for six days",
+            "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
             "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
@@ -10,6 +58,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+            "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -20,12 +76,12 @@
             "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "TikTok first company to be fined under Australia's social media ban",
-            "summary": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
+            "headline": "Has Australia's under-16s social media ban worked, one year on?",
+            "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -36,233 +92,201 @@
             "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "World on borrowed time with AI safety, Microsoft warns",
-            "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "headline": "What AOC's Senate run could mean for her political future",
+            "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-            "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-            "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "North Koreans told to use app to donate for warships",
-            "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
-            "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Two years after Assad, optimism gives way to realism in Syria",
-            "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Nasa publishes first images of the Universe from new space telescope",
-            "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Kenya court declares $2.5bn US health deal unconstitutional",
-            "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss"
         }
     ],
     "north-america": [
         {
-            "headline": "Josh Allen pushes back on criticism of Bills coach Joe Brady, shoulders blame: 'I haven't been myself'",
-            "summary": "Josh Allen says it&apos;s unfair to blame Joe Brady for the Bills&apos; offensive struggles, admitting his mechanics and confidence have been off in recent weeks.",
+            "headline": "AI robot brain can handle more than 40 household tasks",
+            "summary": "Embo&apos;s Cortex AI robot brain lets humanoids load dishwashers and dust shelves, recovering from mistakes mid-task, but some chores still fail often.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/josh-allen-pushes-back-criticism-bills-coach-joe-brady-shoulders-blame-havent-been-myself"
+            "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks"
         },
         {
-            "headline": "Dem congressional hopeful backed land giveaway to nonprofit she helped oversee, records show",
-            "summary": "Chauna Banks moved to donate Baton Rouge lots to a nonprofit she served on the board of in 2021, records show, as her Louisiana 6th District runoff nears.",
+            "headline": "Senate Republicans turn on House GOP for handing Schumer leverage before power shift",
+            "summary": "Senate Republicans say Speaker Mike Johnson&apos;s clean continuing resolution handed Chuck Schumer and Democrats leverage, derailing the farm bill and NDAA.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/dem-congressional-hopeful-backed-land-giveaway-nonprofit-she-helped-oversee-records-show"
+            "url": "https://www.foxnews.com/politics/senate-republicans-turn-house-gop-handing-schumer-leverage-before-power-shift"
         },
         {
-            "headline": "Missing socialite’s  ‘very stressed' husband went to ER as lake town hunts for her, friends and neighbors say",
-            "summary": "Linda Beall, 70, vanished after a Hot Springs holiday gala, and neighbors say husband Garry Odom went to the ER as sonar and drones search Lake Hamilton.",
+            "headline": "Trump signs violent crime order, calls for federal task force in 25 cities",
+            "summary": "Trump&apos;s National Compact to Defeat Violent Crime imposes a 30-year mandatory minimum for armed robbery, carjacking and assault, with life for third felony.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/missing-socialite-husband-very-stressed-went-er-lake-town-hunts-friends-neighbors-say"
+            "url": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities"
         },
         {
-            "headline": "Jake Dickert informs Wake Forest players about Michigan talks, while DeBoer called his own speculation ‘noise’",
-            "summary": "Sources tell OutKick Michigan has held serious talks with Wake Forest coach Jake Dickert about its opening, with no official offer yet as the CFP nears.",
+            "headline": "Fyre Festival comeback planned for next year in Fiji, decade after failed event led to fraud conviction",
+            "summary": "A Fyre Festival is scheduled to take place in Fiji next year, more than a decade after the notorious, failed 2017 festival attempt in the Bahamas.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/jake-dickert-informs-wake-forest-players-michigan-talks-deboer-called-speculation-noise"
+            "url": "https://www.foxnews.com/entertainment/fyre-festival-comeback-planned-next-year-fiji-decade-after-failed-event-led-fraud-conviction"
         },
         {
-            "headline": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
-            "summary": "Obama alumni on &quot;Pod Save America&quot; say the 2028 Democratic nominee will likely be more economically populist yet slightly more culturally conservative.",
+            "headline": "Jake Dickert is swimming in dangerous Kiffin waters & has the internet ID'd Caleb Williams' model girlfriend?",
+            "summary": "Jake Dickert reportedly told his Wake Forest team he&apos;s dabbling with the Michigan job days after an emotional speech on sacrifice at the ACC title game.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/former-obama-aide-admits-country-isnt-ready-far-left-president-after-aoc-skips-2028-white-house-race"
+            "url": "https://www.foxnews.com/outkick-sports/jake-dickert-swimming-dangerous-kiffin-waters-internet-ids-caleb-williams-model-girlfriend"
         },
         {
-            "headline": "Closed-door hearing in Ilhan Omar case could decide what documents are revealed to public amid investigation",
-            "summary": "The Trump DOJ previously accused the Obama-appointed judge of departing from his own precedent in special counsel Jack Smith&apos;s investigation into Trump.",
+            "headline": "NY magazine's 'racial hierarchy' rhetoric draws backlash in wake of fatal NYC subway beating",
+            "summary": "New York magazine faces online criticism over a column arguing the killing of Jacky Liang is being leveraged to push harsher sentences for Black juveniles.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/obama-appointed-judge-rules-unsealing-warrant-documents-ilhan-omar-case"
+            "url": "https://www.foxnews.com/media/ny-magazines-racial-hierarchy-rhetoric-draws-backlash-wake-fatal-nyc-subway-beating"
         },
         {
-            "headline": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
-            "summary": "Ukrainian President Volodymyr Zelenskyy warns Russian drones will reach American soil, and a top drone expert says it is a matter of when, not if.",
+            "headline": "DAVID MARCUS: As clouds of antisemitism grow, Trump’s White House is a ray of Hanukkah hope",
+            "summary": "President Donald Trump said Jewish people &quot;have never had a better friend&quot; in the White House, amid rising antisemitism fears.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/zelenskyy-warns-threat-us-soil-russia-eyes-billions-high-speed-combat-drones"
+            "url": "https://www.foxnews.com/opinion/david-marcus-clouds-antisemitism-grow-trumps-white-house-ray-hanukkah-hope"
         },
         {
-            "headline": "Illegal immigrant dubbed 'Sticky Bandit' charged in alleged spree of 22 jewelry robberies",
-            "summary": "DHS says Yosmar Galavis Altuve, an illegal immigrant, stole gold jewelry in Washington, D.C. and fled on a moped before ICE lodged a detainer.",
+            "headline": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
+            "summary": "The Department of Education stripped the American Bar Association Council of its federally recognized accrediting status, citing failures to meet federal statutory requirements.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/illegal-immigrant-dubbed-sticky-bandit-charged-22-jewelry-robbery-spree"
+            "url": "https://www.foxnews.com/media/trump-education-dept-pulls-federal-backing-from-american-bar-association-accreditor"
         },
         {
-            "headline": "Fight over dipping sauce at Popeye’s drive-thru ends with grandmother working the window shot dead: police",
-            "summary": "Witnesses say a Popeyes drive-thru dispute over extra sauce turned deadly in DeKalb County, Georgia, after a suspect threw a drink and fired a single shot.",
+            "headline": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
+            "summary": "President Donald Trump said Thursday that one of the suspects in the fatal New York City subway beating of Jie Cai &quot;Jacky&quot; Liang is a &quot;sick kid.&quot;",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/fight-over-dipping-sauce-popeyes-drive-thru-ends-grandmother-working-window-shot-dead-po"
+            "url": "https://www.foxnews.com/politics/trump-says-juvenile-suspect-fatal-nyc-subway-beating-wonderful-jacky-liang-sick-kid"
         },
         {
-            "headline": "Travis Kelce getting serious look as Troy Aikman's ESPN replacement if he retires from Chiefs: report",
-            "summary": "The Athletic reported ESPN is seriously eyeing Travis Kelce to replace Troy Aikman on &quot;Monday Night Football&quot; as the Chiefs star weighs his NFL future.",
+            "headline": "From credit cards to subscriptions, people name the financial traps sucking young people dry",
+            "summary": "Reddit users say buy now pay later services like Affirm, online gambling, student loans, and DoorDash are draining young Americans&apos; bank accounts fast.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/travis-kelce-serious-look-troy-aikman-espn-replacement-retires-chiefs-report"
+            "url": "https://www.foxnews.com/outkick-culture/credit-cards-subscriptions-financial-traps-sucking-young-people-dry"
         },
         {
-            "headline": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
-            "summary": "Jessica Biel opened up in the new documentary &quot;Timberlake,&quot; admitting Justin Timberlake exceeded her expectations when they first met years ago.",
+            "headline": "Biden won more votes than any US president — but gets rejected by library picked to host his legacy",
+            "summary": "The Wilmington Institute Free Library board says it never agreed to host the Joe &amp; Jill Biden Presidential Center, despite the city&apos;s announcement.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/entertainment/jessica-biel-makes-blunt-confession-early-sex-life-justin-timberlake-not-kidding"
+            "url": "https://www.foxnews.com/politics/biden-won-more-votes-than-any-us-president-gets-rejected-library-picked-host-his-legacy"
         },
         {
-            "headline": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating",
-            "summary": "Supporters of New York City Mayor Zohran Mamdani reacted to the fatal subway beating of Brooklyn chef Jie Cai &quot;Jacky&quot; Liang at the hands of minor suspects.",
+            "headline": "Indiana is about to be even more frustrated that it has to hit the road and play a tough game in Provo",
+            "summary": "The Indiana Hoosiers face a frozen-field problem at LaVell Edwards Stadium, as BYU lacks the underground heating that its baseball stadium uses.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/mamdani-tax-rich-rallygoers-speak-out-jacky-liang-fatal-nyc-subway-beating"
+            "url": "https://www.foxnews.com/outkick-sports/indiana-frustrated-hit-road-play-tough-game-provo"
         },
         {
-            "headline": "Senate Dems block government funding package just days before shutdown deadline",
-            "summary": "Senate Democrats blocked a key step to advancing a massive funding package ahead of the government shutdown deadline on Friday.",
+            "headline": "Trump DOJ finds Nashville illegally favored minority-owned businesses in city contracts",
+            "summary": "The Justice Department said Nashville&apos;s Equal Business Opportunity Program imposed racial hiring goals, giving the city 10 days to comply.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+            "url": "https://www.foxnews.com/politics/trump-doj-finds-nashville-illegally-favored-minority-owned-businesses-city-contracts"
         },
         {
-            "headline": "Giants' Kayvon Thibodeaux fires profane response at Boomer Esiason, who called him 'horrendous'",
-            "summary": "Kayvon Thibodeaux fired back at Boomer Esiason on X after the WFAN host called the Giants pass rusher &quot;horrendous&quot; and said he &quot;doesn&apos;t do anything.&quot;",
+            "headline": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
+            "summary": "President Donald Trump predicted Thursday that Alexandria Ocasio-Cortez will &quot;most likely&quot; win the Senate seat Chuck Schumer is vacating in 2028.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/giants-kayvon-thibodeaux-fires-profane-response-boomer-esiason-called-him-horrendous"
+            "url": "https://www.foxnews.com/politics/trump-predicts-aoc-most-likely-become-senator-gives-her-lot-credit"
         },
         {
-            "headline": "Vince Neil’s private jet suffered ‘abnormal’ mechanical red flags months before fatal runway disaster",
-            "summary": "The NTSB says an unlatched landing gear pin caused Vince Neil&apos;s Learjet to crash at Scottsdale Airport in February 2025, killing the 78-year-old captain.",
+            "headline": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
+            "summary": "East Carolina University suspended Kappa Alpha Order after one hazing and 12 aggravated assault allegations, as campus officials investigate the claims.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/entertainment/vince-neils-private-jet-suffered-abnormal-mechanical-red-flags-months-before-fatal-runway-disaster"
+            "url": "https://www.foxnews.com/us/east-carolina-fraternity-suspended-hazing-claim-12-aggravated-assault-allegations"
         },
         {
-            "headline": "Colombian president survives suspected assassination attempt as drone strike kills one",
-            "summary": "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one"
-        },
-        {
-            "headline": "Firearms used in Tumbler Ridge mass shooting were legally purchased, RCMP say",
+            "headline": "Canada enters the foreign spy game with secret overseas service",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/british-columbia/which-firearms-were-used-by-tumbler-ridge-shooter-9.7455087?cmp=rss"
+            "url": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312?cmp=rss"
         },
         {
-            "headline": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
-            "summary": "The Trump administration has taken a formal step towards trying to prevent Canadian businesses from selling goods and services to the U.S. government, CBC News has confirmed.",
+            "headline": "16-year-old girl charged with 2nd-degree murder in Toronto home invasion that left musician dead",
+            "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/toronto/michael-eckert-homicide-investigation-update-toronto-police-9.7455445?cmp=rss"
         },
         {
-            "headline": "'No one could verify' whether checks done before a 4-year-old died, Manitoba child welfare director says",
-            "summary": "Manitoba's director of child and family services says the province's order to dissolve the board of its largest child welfare authority was necessary after its \"inadequate response...",
+            "headline": "Mystery buyer of Diana 'revenge dress' is a museum devoted to iconic fashion",
+            "summary": "A Chilean fashion museum scored Princess Diana's \"revenge dress\" at an electrifying auction this week, confirming Thursday it was the winning bidder, paying more than $7 million US...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/manitoba/lauren-anderson-affidavit-cfs-9.7454619?cmp=rss"
+            "url": "https://www.cbc.ca/news/entertainment/diana-revenge-dress-museo-dela-moda-9.7455968?cmp=rss"
         },
         {
-            "headline": "Chiefs call to extend deadline for destruction of residential school abuse records",
-            "summary": "Chiefs at the Assembly of First Nations voted in favour Wednesday of calling for an extension of the deadline to destroy records from the Independent Assessment Process (IAP) of th...",
+            "headline": "Heated Rivalry fans, rejoice! Beloved steamy series is getting its own movie, with slated release in 2027",
+            "summary": "Production is now underway on Heated Rivalry Presents … A Kingfisher Christmas, which will focus on fan-favourite couple Scott Hunter and Kip Grady (played by Francois Arnaud and R...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/indigenous/iap-records-deadline-afn-9.7455000?cmp=rss"
+            "url": "https://www.cbc.ca/news/entertainment/heated-rivalry-holiday-romance-movie-announced-scott-kip-9.7456114?cmp=rss"
+        },
+        {
+            "headline": "Indigenous senators vow to vote against major projects bill if amendments refused",
+            "summary": "Members of the Senate Committee on Indigenous Peoples say they will \"absolutely\" vote against the Carney government's proposed legislation to streamline major project development, ...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930?cmp=rss"
         }
     ],
     "latin-america": [
+        {
+            "headline": "Rubio warns it would be 'very destructive' for Venezuela to break oil deals with the US",
+            "summary": "\n\t   \t      \n\t         US Secretary of State Marco Rubio warned on Wednesday that it \"would be very destructive for Venezuela\" if a future government led by opposition leader María...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/10/rubio-warns-it-would-be-very-destructive-for-venezuela-to-break-oil-deals-with-the-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+            "headline": "Milei signs Central Bank reform banning it from financing the state",
+            "summary": "\n\t   \t      \n\t         Argentine President Javier Milei on Wednesday signed into law a reform of the charter of the Central Bank of Argentina (BCRA) at a ceremony outside the bank'...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+            "headline": "Brazil's lower house approves tax on big tech and higher levy on banks",
+            "summary": "\n\t   \t      \n\t         Brazil's Chamber of Deputies on Wednesday night approved the bill implementing the revenue-raising part of the new stage of President Luiz Inácio Lula da Sil...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2026/12/10/brazil-s-lower-house-approves-tax-on-big-tech-and-higher-levy-on-banks?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
         {
             "headline": "Milei accuses Catholic University of politicising poverty data and calls its director a \"liar\"",
             "summary": "\n\t   \t      \n\t         Argentine President Javier Milei on Wednesday stepped up his criticism of the Catholic University of Argentina's (UCA) Social Debt Observatory, which put pov...",
@@ -286,22 +310,6 @@
                 "mercopress.com"
             ],
             "url": "https://en.mercopress.com/2026/12/08/brazil-s-foreign-ministry-evacuated-over-threat-by-man-outside-its-brasilia-headquarters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Venezuela presses London over gold held at the Bank of England during Elmore visit",
-            "summary": "\n\t   \t      \n\t         The Venezuelan government raised the return of the 31 tonnes of gold the country holds at the Bank of England during a visit to Caracas by British Minister f...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/08/venezuela-presses-london-over-gold-held-at-the-bank-of-england-during-elmore-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Brazil debates lowering the age of criminal responsibility to 16 for all crimes",
-            "summary": "\n\t   \t      \n\t         A special committee of Brazil's Chamber of Deputies met to debate and vote on a report proposing to lower the age of criminal responsibility from 18 to 16 fo...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/08/brazil-debates-lowering-the-age-of-criminal-responsibility-to-16-for-all-crimes?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
         }
     ],
     "east-asia": [
@@ -322,73 +330,81 @@
             "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Australia police arrest accountant accused of spying for China",
-            "summary": "He is accused of hiring a private investigator to compile information about a Hong Kong activist.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "India wants to be a chip powerhouse. What's standing in its way?",
             "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
-            "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
         }
     ],
     "south-asia": [
         {
-            "headline": "Will deepen India's strategic, economic ties: PM Modi kicks off four-nation tour",
-            "summary": "In his departure statement, the Prime Minister said he is looking forward to sharing India's perspectives on growth, energy and innovation and working with fellow G20 members at th...",
+            "headline": "Gut bacteria may hold key to conserving India’s Slender Loris",
+            "summary": "No summary available.",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece"
+            "url": "https://www.thehindu.com/news/national/telangana/gut-bacteria-may-hold-key-to-conserving-indias-slender-loris/article71798952.ece"
         },
         {
-            "headline": "Man poses as writer, steals clothes worth ₹50,000 from Janhvi Kapoor’s Mumbai residence; arrested",
-            "summary": "According to sources, Kalarickal waited for over half an hour to meet the actor. However, his behaviour raised suspicion among the domestic staff",
+            "headline": "Infosys signs agreement with Sri Lankan government for Unique Digital Identity project",
+            "summary": "The programme, to be implemented in phases from 2026 to 2030, is expected to cover approximately 17.5 million citizens aged 15 and above, the President’s office further said",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/cities/mumbai/man-poses-as-writer-steals-clothes-worth-50000-from-janhvi-kapoors-mumbai-residence-arrested/article71797060.ece"
+            "url": "https://www.thehindu.com/news/national/infosys-signs-agreement-with-sri-lankan-government-for-unique-digital-identity-project/article71799859.ece"
         },
         {
-            "headline": "How secure is the open-source code powering India’s digital systems? | Explained",
-            "summary": "CERT-In’s software inventory guidelines aim to improve visibility into software components, but experts say identifying vulnerabilities, securing applications and monitoring them t...",
+            "headline": "Indo-U.S. deal to impact farmers, MSMEs: Trade unions",
+            "summary": "Pledging support to the agitations announced by the Samyukt Kisan Morcha against the deal, the CTUs said in a statement that any agreement that opens up Indian agriculture to the “...",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece"
+            "url": "https://www.thehindu.com/news/national/indo-us-deal-to-impact-farmers-msmes-trade-unions/article71800600.ece"
         },
         {
-            "headline": "India, Oman Coast Guards discuss enhanced maritime cooperation in Arabian Sea",
-            "summary": "According to Ministry of defence, the discussions took place during the 7th India Coast Guard–Royal Oman Police Coast Guard (ICG–ROPCG) High-Level Meeting held at the Coast Guard H...",
+            "headline": "Traffic curbs around LB Stadium on Friday for Khelo India Youth Games opening ceremony",
+            "summary": "The stretches to be avoided include Liberty Junction-Basheerbagh Junction-BJR Circle-SBI Gunfoundry, Lakdikapul-Ravindra Bharathi-HTP Junction-AR Petrol Pump-Chapel Road-Nampally R...",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece"
-        },
-        {
-            "headline": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-            "summary": "“I think the impediments standing in the way are not insurmountable. They just require a few more weeks of attention, but I am optimistic we are going to have a trade deal with Ind...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece"
+            "url": "https://www.thehindu.com/news/national/telangana/traffic-curbs-around-lb-stadium-on-friday-for-khelo-india-youth-games-opening-ceremony/article71799691.ece"
         }
     ],
     "europe": [
+        {
+            "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+            "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "What can Germany's far-right AfD do with its new power in east?",
+            "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+            "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+            "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
             "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
@@ -398,28 +414,12 @@
             "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-            "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+            "headline": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+            "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-            "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-            "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "French billionaire slapped in the face as he arrives at court",
@@ -430,28 +430,28 @@
             "url": "https://www.bbc.co.uk/news/videos/cklyldl3vz6do?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Belgian murderer swaps clothes with daughter to escape prison",
-            "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+            "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+            "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Germany's 'White Tiger' online predator sentenced to over nine years",
-            "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+            "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+            "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Zelensky warns UK that Russia 'hates you'",
-            "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+            "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+            "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
@@ -470,20 +470,12 @@
             "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "What Spain's election means for Europe",
-            "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+            "headline": "Highest civilian deaths in Ukraine since 2022, UN says",
+            "summary": "BBC Verify looks into United Nations data which shows more civilians in Ukraine have been killed in 2026 than 2022 - the first year of Russia's full-scale invasion.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Estonia's border shutdown with Russia poses dilemma for families",
-            "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
@@ -502,55 +494,55 @@
             "url": "https://www.bbc.co.uk/news/videos/crz9d2k9z839o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Zelensky comes to UK with 'stark warning' on Russia",
-            "summary": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
-            "summary": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new...",
+            "headline": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
+            "summary": "Russia is deploying a new generation of missiles to intensify its bombardment of Ukraine. Highly manoeuvrable and produced in large quantities, they are designed to overwhelm Ukrai...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity"
+            "url": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine"
         },
         {
-            "headline": "Nearly 30 years after the Troubles, Belfast remains on edge",
-            "summary": "Despite the signing of the Good Friday Agreement of 1998, which put an end to the violence in Northern Ireland known as the Troubles, tensions remain between nationalist Catholic a...",
+            "headline": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+            "summary": "Russian President Vladimir Putin declined to give a timeline on ending the Ukraine war during his yearly marathon news conference on Thursday. Asked by reporters on the end of the ...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/tv-shows/focus/20261209-nearly-30-years-after-the-troubles-belfast-remains-on-edge"
+            "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
         },
         {
-            "headline": "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says",
-            "summary": "Ukraine hit the Russian port city of Taganrog killing at least eight people, local authorities said on Wednesday. The governor of the Rostov region, Yury Slyusar, described the str...",
+            "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
+            "summary": "Spain's national police force on Thursday said it suspected Moroccan authorities of fomenting and exploiting Ceuta's ongoing migrant crisis. On July 30-31, tens of thousands of mig...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261209-ukrainian-air-strike-hits-russian-port-city-of-taganrog-local-governor-says"
+            "url": "https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge"
         },
         {
-            "headline": "Iranian-British man charged with carrying out surveillance for Tehran",
-            "summary": "Siavash Rastinifard, a British-Iranian dual national, will appear in a London court on Wednesday after UK prosecutors charged him with conducting surveillance for Tehran. Police ar...",
+            "headline": "Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
+            "summary": "As Vladimir Putin holds his annual press conference, Russia faces a stagnating civilian economy, continued Ukrainian attacks on its oil refineries and slow progress on the battlefi...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261209-iranian-british-man-charged-with-carrying-out-surveillance-for-tehran"
+            "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
         },
         {
-            "headline": "AfD's state premiership 'a test of the health and of the resilience of German democracy'",
-            "summary": "Germany's anti-immigration AfD won a vote on Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has t...",
+            "headline": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+            "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days for what Attorney General Todd Blanche described as discussions with his law enforcement counterparts in ...",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy"
+            "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013"
         }
     ],
     "middle-east": [
+        {
+            "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+            "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
             "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
@@ -632,38 +624,6 @@
             "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-            "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-            "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-            "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-            "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
             "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
             "sources": [
@@ -710,9 +670,65 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "How could Israel break election deadlock? Here are four scenarios",
+            "summary": "With more than 90% of votes counted, all signs point to an impasse. The most likely outcome may be new elections.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Watch: What hurdles remain before a new Israeli government forms?",
+            "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Inside a West Bank church set on fire by Israeli extremists",
+            "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
         }
     ],
     "africa": [
+        {
+            "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+            "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Kenya's capital risks running out of water by April 2027 if rains fail",
+            "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Nigeria demands justice after citizen is shot dead by South African police",
+            "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Deadly Nigeria attacks prompt fresh appeal for US help",
+            "summary": "Nigeria faces growing ethnic and religious violence, with deadly attacks and kidnappings.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
             "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
@@ -720,22 +736,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "UN warns drug money is fuelling violence across Africa",
-            "summary": "UN official warns drugs trade in Africa has risen 20-fold in a decade and continues to finance instability.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Kenya court declares $2.5bn US health deal unconstitutional",
-            "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
@@ -810,6 +810,14 @@
             "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Six sides discover Women's World Cup play-off fate",
+            "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
             "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
             "sources": [
@@ -834,44 +842,20 @@
             "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Kenya part company with McCarthy seven months before Afcon",
-            "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Africa: Malaria Gains Under Pressure As Disease Changes and Progress Slows",
-            "summary": "[WHO] Global progress against malaria has saved lives, but conflicts, extreme weather, biological threats and persistent financing gaps threaten the hard-won gains, according to th...",
+            "headline": "Africa: All of Africa Today - December 10, 2026",
+            "summary": "[allAfrica]",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612090416.html"
+            "url": "https://allafrica.com/stories/202612100173.html"
         },
         {
-            "headline": "West Africa: Nigeria Assures Ecowas of Readiness to Conduct Credible Elections in 2027",
-            "summary": "[Premium Times] The &#x2060;&#x2060;&#x2060;&#x2060;&#x2060;&#x2060;government also reaffirmed its commitment to the principles of regional solidarity, collective responsibility an...",
+            "headline": "South Sudan: South Sudan Presidential Hopeful Asks to Pay Election Fee in Cattle",
+            "summary": "[allAfrica] A South Sudanese presidential hopeful has asked the National Electoral Commission to accept cattle instead of cash as payment for the presidential nomination fee.",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612090364.html"
-        },
-        {
-            "headline": "Africa: Burkina Faso's Pioneering Climate Security Strategy Could Boost Sahel Stability",
-            "summary": "[ISS] Adopting a world-first plan is a major step, but split mandates and scattered data could stall implementation.",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612090310.html"
-        },
-        {
-            "headline": "Nigeria: Nigeria Declared Ebola-Free - a Victory for Preparedness and Continental Solidarity",
-            "summary": "[Africa CDC] Addis Ababa, Ethiopia | 7 December 2026",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612080009.html"
+            "url": "https://allafrica.com/stories/202612100161.html"
         }
     ],
     "oceania": [
@@ -884,8 +868,8 @@
             "url": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "TikTok first company to be fined under Australia's social media ban",
-            "summary": "The firm failed to hand over documents as Australia investigates breaches of its law, the government says.",
+            "headline": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+            "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
