@@ -1,8 +1,40 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-21 17:52:35 UTC"
+        "last_updated": "2026-12-22 02:07:07 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+            "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination ...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+        },
+        {
+            "headline": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+            "summary": "The UN&nbsp;Security Council has adopted a resolution recommending that the General Assembly appoint&nbsp;Catherine Pollard&nbsp;as Caretaker&nbsp;Secretary-General, as the process...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
+        },
+        {
+            "headline": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+            "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (U...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
+        },
+        {
+            "headline": "Famine projected in three areas of South Sudan by March",
+            "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding ...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
+        },
         {
             "headline": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
             "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council...",
@@ -130,192 +162,112 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
-        },
-        {
-            "headline": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-            "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty ...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169016"
-        },
-        {
-            "headline": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-            "summary": "War is being normalised and international cooperation is in retreat, Secretary-General&nbsp;António Guterres&nbsp;said on Wednesday, looking back on what he called a “decade of ext...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169015"
-        },
-        {
-            "headline": "Security Council LIVE: How do we make peace last?",
-            "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of ...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169013"
-        },
-        {
-            "headline": "Ukraine: War and cold forced nearly 4 million to flee",
-            "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, ...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169012"
         }
     ],
     "north-america": [
         {
-            "headline": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-            "summary": "Benjamin Netanyahu claims a massive strike on Iran was canceled by Gadi Eisenkot and Avigdor Lieberman, as Eisenkot&apos;s party calls the accusation a lie.",
+            "headline": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
+            "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting"
+            "url": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast"
         },
         {
-            "headline": "Bill Maher says Donald Trump is 'f------ cool in person' during conversation with Nick Cannon",
-            "summary": "Bill Maher says Donald Trump is &quot;cool in person&quot; during a chat with Nick Cannon, who said he would have told the comedian he was &quot;busy&quot; if he was invited to &qu...",
+            "headline": "EXCLUSIVE: Union faces civil rights complaint over demand that hospitals divest Israeli 'human capital'",
+            "summary": "America First Legal filed EEOC discrimination charges against CIR, SEIU Local 1957, over a resolution urging hospitals to divest Israeli &quot;human capital.&quot;",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/bill-maher-says-donald-trump-f-cool-person-conversation-nick-cannon"
+            "url": "https://www.foxnews.com/media/exclusive-union-faces-civil-rights-complaint-demand-hospitals-divest-israeli-human-capital"
         },
         {
-            "headline": "Reporter's Notebook: How Republican rebellions defined Mike Johnson’s speakership",
-            "summary": "House Speaker Mike Johnson has lost 12 rule votes in three-plus years as rank-and-file Republicans feel emboldened to challenge leadership on the floor.",
+            "headline": "Some Democratic governors opting into Trump education tax program after others reject it",
+            "summary": "Gov. Mikie Sherrill opts New Jersey into President Donald Trump&apos;s federal scholarship tax credit, citing expanded resources for students ahead of Jan. 1.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/reporters-notebook-how-republican-rebellions-defined-mike-johnsons-speakership"
+            "url": "https://www.foxnews.com/media/democratic-governors-opting-trump-education-tax-program-after-others-reject"
         },
         {
-            "headline": "Mom’s insanity verdict sparks Lindsay Clancy comparison from her defense lawyer",
-            "summary": "Andrea Faust&apos;s attorney says her Durham insanity verdict is &quot;eerily similar&quot; to Lindsay Clancy&apos;s case and hopes Clancy wins the same outcome in 2027.",
+            "headline": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+            "summary": "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/moms-insanity-verdict-sparks-lindsay-clancy-comparison-defense-lawyer"
+            "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait"
         },
         {
-            "headline": "WWE star Jade Cargill sends direct warning to critics who come after her family",
-            "summary": "WWE star Jade Cargill says she will sue fans who attack her family, warning on X that criticism of her on-screen character has crossed a serious line.",
+            "headline": "LSU star MiLaysia Fulwiley caught on video in mid-boarding airplane dispute over her smelly food choice",
+            "summary": "Viral video captures MiLaysia Fulwiley clashing with passengers over wing smells on American Airlines flight, as JaMeesia Ford fired back in her defense.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/wwe-star-jade-cargill-sends-direct-warning-critics-come-after-her-family"
+            "url": "https://www.foxnews.com/outkick-sports/lsu-star-milaisia-fulwiley-caught-video-mid-boarding-airplane-dispute-smelly-food-choice"
         },
         {
-            "headline": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
-            "summary": "Treasury Secretary Scott Bessent says FinCEN will pay whistleblowers 10% to 30% of penalties starting June 2027, after nearly 4,000 fraud tips poured in.",
+            "headline": "Dramatic dashcam shows off-duty sergeant rush to extinguish fire, saving family home and dog",
+            "summary": "Dashcam video captures Tennessee Sgt. Domenico Buffa dousing flames from a wood-burning furnace, saving a house and dog days before Christmas.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june"
+            "url": "https://www.foxnews.com/us/dramatic-dashcam-shows-off-duty-sergeant-rush-extinguish-fire-saving-family-home-dog"
         },
         {
-            "headline": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-            "summary": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie &quot;are now in THE TRUMP GRAVEYARD.&quot;",
+            "headline": "Illinois school district defied dad's request over daughter's name, told staff to ignore him: lawsuit",
+            "summary": "An Illinois father alleges a school district ignored his request to use only his daughter&apos;s given name and socially transitioned her without parental consent.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard"
+            "url": "https://www.foxnews.com/media/illinois-school-district-defied-dads-request-daughters-name-told-staff-ignore-him-lawsuit"
         },
         {
-            "headline": "USMNT appoint proven manager Roberto Martinez as head coach through the 2030 World Cup",
-            "summary": "Robert Martinez will lead the United States men&apos;s national team through the 2030 World Cup, bringing a 2018 third-place finish with Belgium as coach.",
+            "headline": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+            "summary": "Rep. Lauren Boebert of Colorado announced she would be leaving Congress immediately, stepping down days before her term was sent to end.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/usmnt-appoint-proven-manager-roberto-martinez-head-coach-through-2030-world-cup"
+            "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts"
         },
         {
-            "headline": "NASCAR fans are angry because a driver threw on a checkered bikini and did her best Danica Patrick? Come on.",
-            "summary": "Natalie Decker&apos;s bikini car wax commercial has NASCAR fans furious, drawing Danica Patrick-GoDaddy comparisons while Steve O&apos;Donnell defends stage racing.",
+            "headline": "Hazing scandal rocks Boston College as 'thorough' investigation leads to men's hockey team suspension",
+            "summary": "Boston College suspended its men&apos;s hockey team through Jan. 9 after a hazing investigation, with sanctions and mandated anti-hazing training.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/nascar-fans-angry-driver-threw-checkered-bikini-danica-patrick"
+            "url": "https://www.foxnews.com/outkick-sports/hazing-scandal-rocks-boston-college-thorough-investigation-leads-mens-hockey-team-suspension"
         },
         {
-            "headline": "Sophie Cunningham bucks dating rumors, puts PBR video mystery man in the friend zone",
-            "summary": "Screencaps, America&apos;s Best Daily Column, covers Sophie Cunningham&apos;s cowboy search, Genie Bouchard&apos;s Google surge and Arch Manning stats debates.",
+            "headline": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
+            "summary": "The Democratic Socialists of America slam Zohran Mamdani and Kathy Hochul for teaming with the Trump administration on targeting repeat subway offenders.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/sophie-cunningham-bucks-dating-rumors-puts-pbr-video-mystery-man-friend-zone"
+            "url": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration"
         },
         {
-            "headline": "Viral Reddit thread reveals what people are most confident will happen in the year 2027",
-            "summary": "Reddit users predict 2027 will bring streaming price hikes, data breaches, cyberattacks, and mass AI job losses, plus a few hopeful answers too.",
+            "headline": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
+            "summary": "The Islamic Republic faces day 30 of a truckers&apos; strike blanketing 30 cities, as Scott Bessent voices solidarity and labor unrest spreads nationwide.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-culture/viral-reddit-thread-reveals-people-confident-will-happen-year-2027"
+            "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown"
         },
         {
-            "headline": "Baker Mayfield throws serious shade at Browns shortly after Bucs get eliminated from playoff contention",
-            "summary": "Baker Mayfield took a playful jab at his former Cleveland Browns team after the Tampa Bay Buccaneers were eliminated from playoff contention by the Saints.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-sports/baker-mayfield-throws-serious-shade-browns-shortly-after-bucs-eliminated-playoff-contention"
-        },
-        {
-            "headline": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
-            "summary": "Rosie O&apos;Donnell says her son Blake saved her from choking on pizza crust during a family meal, sharing the terrifying ordeal in an Instagram post.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/entertainment/rosie-odonnell-nearly-choked-death-pizza-crust-son-blake-saved-her"
-        },
-        {
-            "headline": "Senate balks at some Trump nominees, confirming dozens of others",
-            "summary": "The Senate blocked Donald Trump&apos;s picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others"
-        },
-        {
-            "headline": "‘Ghostbusters’ actress says California government ‘not helping’ enough to combat Hollywood industry decline",
-            "summary": "Actress Annie Potts told Entertainment Weekly that California&apos;s government is failing Hollywood as film and television productions move out of the state.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/media/ghostbusters-actress-says-california-government-not-helping-enough-combat-hollywood-industry-decline"
-        },
-        {
-            "headline": "Country music and deer hunting collide as singer HARDY lands a monster buck this season",
-            "summary": "Country music star Michael Hardy harvested a brush country monster buck at Cactus Jack Ranch, and the photo shows a brute that scored 180 inches.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season"
-        },
-        {
-            "headline": "Police respond to multiple collisions, buses detoured as snow piles up in Calgary",
+            "headline": "Liberals' cyberattack messaging 'caused more panic and fear,' Poilievre says",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/calgary/calgary-snow-9.7469955?cmp=rss"
+            "url": "https://www.cbc.ca/news/politics/poilievre-criticizes-liberal-cyberattack-messaging-9.7470944?cmp=rss"
         },
         {
-            "headline": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
-            "summary": "",
+            "headline": "13-year-old in custody after woman shot to death in west Edmonton",
+            "summary": "Edmonton police say a 13-year-old has been taken into custody after a woman was shot to death in west Edmonton Sunday.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss"
-        },
-        {
-            "headline": "Identity fraud damaged her credit in 2023 — she’s still fighting to fix it",
-            "summary": "An Ottawa woman is struggling to recover her good credit score after apparent fraudulent accounts were opened in her name, which nearly doubled the cost of buying a used car and no...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/edmonton/death-shooting-teen-9.7470177?cmp=rss"
         },
         {
             "headline": "No place for Liam: Teen with autism spending Christmas in hospital as family's options run out",
@@ -324,42 +276,57 @@
                 "rss.cbc.ca"
             ],
             "url": "https://www.cbc.ca/news/canada/ottawa/no-place-for-liam-teen-with-autism-spending-christmas-in-hospital-as-family-s-options-run-out-9.7466308?cmp=rss"
+        },
+        {
+            "headline": "The National | Winter storms blast multiple provinces",
+            "summary": "Dec. 21, 2026 | Winter storms slam parts of Eastern and Western Canada, disrupting holiday travel. Growing calls for the government to clarify how people's money is protected if a ...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss"
+        },
+        {
+            "headline": "Workers at 4 major Canadian airports protest privatization plans",
+            "summary": "Protests took place at some of Canada’s busiest airports Monday in opposition to a federal plan that could see private investors take over airport operations.",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593?cmp=rss"
+        },
+        {
+            "headline": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
+            "summary": "The U.S. Congress has cleared the proposed sale of 16 Black Hawk helicopters to Canada's special forces. The Carney government suspended the purchase last summer amid trade tension...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss"
+        },
+        {
+            "headline": "Joanne Young calls for change after ex-husband sentenced to life in prison for drugging, raping her",
+            "summary": "Joanne Young, who recently met with Gisèle Pelicot, says she is speaking out so \"no other woman and no other family goes through this.\" Her ex-husband was sentenced Monday to life ...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/world/british-man-sentenced-joanne-young-9.7470128?cmp=rss"
+        },
+        {
+            "headline": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
+            "summary": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal de...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss"
+        },
+        {
+            "headline": "Her identity was stolen to open Fido, Rogers Bank and Canadian Tire accounts. Years later, she's still trying to fix her credit",
+            "summary": "An Ottawa woman is struggling to recover her good credit score after apparent fraudulent accounts were opened in her name, which nearly doubled the cost of buying a used car and no...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987?cmp=rss"
         }
     ],
-    "latin-america": [
-        {
-            "headline": "Falklands ship row derails Chile-Argentina energy summit",
-            "summary": "\n\t   \t      \n\t         The dispute over the voyage of the Chilean cargo ship Danstar from Punta Arenas to the Falkland Islands has begun to affect the bilateral agenda between Chil...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "US strike on alleged drug boat in Caribbean kills four",
-            "summary": "\n\t   \t      \n\t         The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in t...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "HMS Bulwark joins the Brazilian Navy as NDM Oiapoque",
-            "summary": "\n\t   \t      \n\t         A ceremony in Devonport brought down the White Ensign for the final time and marked the end of HMS Bulwark's time in the Royal Navy. The amphibious assault s...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/20/hms-bulwark-joins-the-brazilian-navy-as-ndm-oiapoque?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "UK responds after Argentine MP tears British flag in Congress",
-            "summary": "\n\t   \t      \n\t         The British embassy in Buenos Aires described as \"inappropriate and offensive\" the action of Argentine congressman Aldo Leiva, who tore up a United Kingdom f...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        }
-    ],
+    "latin-america": [],
     "east-asia": [
         {
             "headline": "China detains 60 people in diseased pork scandal",
@@ -420,31 +387,55 @@
     ],
     "south-asia": [
         {
-            "headline": "President appoints J. Mishra, Nataraj as Supreme Court judges",
-            "summary": "Chief Justice of India Surya Kant is scheduled to swear them in at a ceremony in the Supreme Court, bringing the court to its full sanctioned judicial strength of 38 judges",
+            "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+            "summary": "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece"
+            "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece"
         },
         {
-            "headline": "Recent trade deals protect farmer interests and provide new opportunities, says Piyush Goyal",
-            "summary": "Sensitive agricultural products have been safeguarded in the recent deals finalised with Canada, the U.S., and the EU, says Mr. Goyal; Congress leaders defend UPA-era trade deals, ...",
+            "headline": "Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR",
+            "summary": "Several citizens alleged that their names had been removed even before the SIR exercise began, without notice or due process. Others described being wrongly categorised under the A...",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/recent-trade-deals-protect-farmer-interests-and-provide-new-opportunities-says-piyush-goyal/article71841380.ece"
+            "url": "https://www.thehindu.com/news/cities/Delhi/jan-adalat-in-delhi-publicly-impeaches-cec-gyanesh-kumar-adopts-10-resolutions-against-sir/article71842518.ece"
         },
         {
-            "headline": "Eight killed, 35 injured as speeding DTC bus ploughs into vehicles, pedestrians in south Delhi’s Sangam Vihar",
-            "summary": "Route 440 electric bus rammed into traffic waiting at Hamdard red light before crashing into a Metro construction-site wall; driver arrested as police probe brake failure and overs...",
+            "headline": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
+            "summary": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into...",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/cities/Delhi/speeding-dtc-runs-over-several-people-in-south-delhis-sangam-vihar/article71840505.ece"
+            "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
+        },
+        {
+            "headline": "A defining week for India’s global trade ambitions",
+            "summary": "India’s major trade developments over five days signal a new approach, but the real work begins now",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/opinion/op-ed/a-defining-week-for-indias-global-trade-ambitions/article71842217.ece"
+        },
+        {
+            "headline": "Madras High Court launches e-services through Arattai mobile app",
+            "summary": "Chief Justice Sushrut Arvind Dharmadhikari launches the new citizen centric service through an app developed in India",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-launches-e-services-through-arattai-mobile-app/article71842526.ece"
         }
     ],
     "europe": [
+        {
+            "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+            "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "European investigators to help Serbia establish cause of deadly explosion",
             "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
@@ -452,14 +443,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-            "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -476,6 +459,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+            "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
@@ -596,17 +587,17 @@
                 "france24.com"
             ],
             "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"
-        },
-        {
-            "headline": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
-            "summary": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a morta...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv"
         }
     ],
     "middle-east": [
+        {
+            "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+            "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
             "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
@@ -654,30 +645,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-            "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Trump to host new Israeli PM in Florida next week",
-            "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-            "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
@@ -766,9 +733,33 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+            "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Why is flooding in Gaza so bad?",
+            "summary": "BBC Verify looks at flooding in Gaza and satellite imagery showing tent camps and makeshift shelters covering the strip.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cmx20j7kg3d5o?at_medium=RSS&at_campaign=rss"
         }
     ],
     "africa": [
+        {
+            "headline": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+            "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
             "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
@@ -784,14 +775,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Arrests after nearly six million Kenyan coins stolen in UK",
-            "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
