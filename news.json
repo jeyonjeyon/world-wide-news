@@ -1,8 +1,32 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-22 19:15:35 UTC"
+        "last_updated": "2026-12-23 00:26:41 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+            "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169058"
+        },
+        {
+            "headline": "Catherine Pollard: A career behind the scenes at the United Nations",
+            "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a ...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169057"
+        },
+        {
+            "headline": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+            "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery,...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169054"
+        },
         {
             "headline": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
             "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned ...",
@@ -138,152 +162,120 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169024"
-        },
-        {
-            "headline": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-            "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal ...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169023"
-        },
-        {
-            "headline": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-            "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169019"
-        },
-        {
-            "headline": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-            "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief V...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169020"
         }
     ],
     "north-america": [
         {
-            "headline": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
-            "summary": "Mike Waltz says Trump has never said a negative word about him, dismissing Signalgate as &quot;a bunch of hullabaloo&quot; ahead of his return to the White House.",
+            "headline": "One 9-hour window is the absolute worst time to drive for Christmas this week",
+            "summary": "Christmas traffic could be twice as bad in major metros like New York City and Houston, says AAA this year, as 108.4 million drivers hit the roads over 12 days.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium"
+            "url": "https://www.foxnews.com/travel/one-9-hour-window-absolute-worst-time-drive-christmas-week"
         },
         {
-            "headline": "Television execs think Sean McVay could leave coaching for broadcasting this offseason",
-            "summary": "Sean McVay&apos;s TV watch is on as Amazon reportedly covets the Rams coach, with Kirk Herbstreit&apos;s opt-out clause hinting at the streaming giant&apos;s interest.",
+            "headline": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
+            "summary": "NASA&apos;s &quot;Christmas Tree Cluster,&quot; or NGC 2264, sits 2,500 light-years from Earth, with young stars glowing like holiday lights in the Milky Way.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/television-execs-think-sean-mcvay-could-leave-coaching-broadcasting-offseason"
+            "url": "https://www.foxnews.com/us/nasas-cosmic-christmas-tree-sparks-grinch-comparisons-after-agency-shares-holiday-themed-image"
         },
         {
-            "headline": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
-            "summary": "Gadi Eisenkot will present Donald Trump an olive tree sculpture crafted from Hamas rockets, honoring son Gal, killed in Gaza while rescuing hostages.",
+            "headline": "Trump says 'no immediate plan' on Iran after Eisenkot talks, shrugs off Israel protests",
+            "summary": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting"
+            "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
         },
         {
-            "headline": "Trump Accounts architect launches America.Gives to fund kids in need, pledges $1M match",
-            "summary": "Invest America CEO Brad Gerstner launches America.Gives, calling it &quot;the Salvation Army for the 530A accounts,&quot; while pledging to match the first $1 million donated this ...",
+            "headline": "Prosecutors drop charges against parents accused of hosting massive teen party in wealthy suburb",
+            "summary": "Prosecutors dropped charges against the McLean, Virginia couple after police footage showed no alcohol, drugs or illegal fireworks at the teen party.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/trump-accounts-architect-launches-america-gives-fund-kids-need-pledges-1m-match"
+            "url": "https://www.foxnews.com/us/prosecutors-drop-charges-parents-accused-hosting-massive-teen-party-wealthy-suburb"
         },
         {
-            "headline": "‘Yellowstone’ creator Taylor Sheridan says Hollywood pushes an agenda and thinks 'they're so f------ special'",
-            "summary": "Taylor Sheridan told Shawn Ryan that Hollywood pushes an agenda because everyone there thinks they&apos;re special, calling it a dumb business model.",
+            "headline": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+            "summary": "The Islamic Revolutionary Guard Corps vows a harsh response to America after a drone strike in southern Iraq and a deadly blast outside Tehran.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/taylor-sheridan-says-hollywood-pushes-agenda-thinks-theyre-so-special"
+            "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc"
         },
         {
-            "headline": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-            "summary": "The Trump administration&apos;s agreement to sell Red Cross Square to the Donald J. Trump Presidential Library Foundation faces swift pushback from Democrats.",
+            "headline": "Craig Carton blasts ex-ESPN host over ‘McCarthyism’ and antisemitic tropes targeting Jewish team owners",
+            "summary": "Craig Carton accuses Pablo Torre of pushing antisemitic tropes after Torre claimed following sports money leads to Jewish billionaires and Israel.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion"
+            "url": "https://www.foxnews.com/outkick-sports/craig-carton-blasts-ex-espn-host-mccarthyism-antisemitic-tropes-targeting-jewish-team-owners"
         },
         {
-            "headline": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
-            "summary": "FIRST ON FOX — America First Legal filed a federal complaint saying the School District of Philadelphia&apos;s Policy 252 violates FERPA, PPRA and Title IX.",
+            "headline": "El-Sayed brushes off Vance attacks, says 'he has to swear me in' regardless of feud",
+            "summary": "Sen.-elect Abdul El-Sayed says he&apos;ll work with JD Vance despite Vance calling him &quot;evil&quot; and a &quot;psychopath,&quot; as he plans to swear his oath on the Quran.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat"
+            "url": "https://www.foxnews.com/media/el-sayed-brushes-off-vance-attacks-says-he-has-swear-me-in-regardless-feud"
         },
         {
-            "headline": "The real lessons AmericaFest reveals for the vice president and conservative movement",
-            "summary": "At AmericaFest in Phoenix, Reps. Chip Roy and Keith Self warned of the red-green alliance while JD Vance&apos;s speech was viewed as uninspiring by many.",
+            "headline": "Team Canada and Team USA having to wear generic sweaters for World Juniors is a travesty",
+            "summary": "Hockey Canada says the IIHF barred its National Junior Team from wearing national jerseys at the World Junior Championships over commercial rights.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/real-lessons-americafest-reveals-vice-president-conservative-movement"
+            "url": "https://www.foxnews.com/outkick-sports/team-canada-team-usa-generic-sweaters-world-juniors-travesty"
         },
         {
-            "headline": "Anthropic is undermining human control of Claude – while gunning for a monopoly",
-            "summary": "Anthropic&apos;s new constitution tells Claude it may have moral status and dignity, fueling fears of AI regulation that locks in regulatory capture.",
+            "headline": "EXCLUSIVE: Minnesota man admits role in $3.4M scheme to defraud state housing program",
+            "summary": "Ibrahim Abdi pleaded guilty as Fox News learned of a $3.4 million Minnesota Medicaid housing fraud that paid $3.2 million for services never provided.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/anthropic-undermining-human-control-claude-gunning-monopoly"
+            "url": "https://www.foxnews.com/us/exclusive-minnesota-man-admits-role-3-4m-scheme-defraud-state-housing-program"
         },
         {
-            "headline": "Food Network star Ina Garten's favorite kitchen gadgets start at just $8",
-            "summary": "Ina Garten&apos;s go-to gadgets, from a $8 oven thermometer to an Oxo food scale, are all available on Amazon.",
+            "headline": "This $10 wallet helps keep digital thieves away from your credit cards",
+            "summary": "Although RFID skimming is rare, Travelambo&apos;s $10 wallets for men and women offer slim designs, dozens of colors and tens of thousands of rave reviews.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/deals/ina-garten-favorite-kitchen-gadgets"
+            "url": "https://www.foxnews.com/deals/rfid-blocking-wallet-amazon-deal"
         },
         {
-            "headline": "Joe Montana's passing yard mark surpassed by unsuspecting NFL veteran",
-            "summary": "Andy Dalton passed Joe Montana in career passing yards after a 309-yard, three-touchdown game in the Atlanta Falcons&apos; 22-21 win over Washington.",
+            "headline": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
+            "summary": "Su Yuanmiao was extradited from Japan to the U.S. to face charges over Burma crypto fraud compounds that allegedly trafficked thousands, prosecutors say.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/joe-montana-passing-yard-mark-surpassed-unsuspecting-nfl-veteran"
+            "url": "https://www.foxnews.com/us/alleged-chinese-scam-compound-leader-su-yuanmiao-extradited-us-face-federal-charges"
         },
         {
-            "headline": "Americans in high-risk nation reminded that prescription drugs could bring 'severe punishment'",
-            "summary": "The U.S. State Department reminds American travelers to Russia that even trace amounts of THC or CBD, plus prescription drugs, can mean years in jail, labor camps and solitary conf...",
+            "headline": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+            "summary": "U.S. intelligence reportedly linked Russia to a deadly explosion at Serbia&apos;s Prva Iskra TNT factory that killed up to 20 people in December.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/travel/americans-high-risk-nation-reminded-prescription-drugs-could-bring-severe-punishment"
+            "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage"
         },
         {
-            "headline": "Deadly coronavirus relative surfaces in China with no clear link between patients",
-            "summary": "China&apos;s first MERS cases since 2015 hit Urumqi, with one death and no source. The World Health Organization says the virus rarely spreads between people.",
+            "headline": "Dangerous object wrapped in tinfoil inside kneepads nabbed by TSA officers",
+            "summary": "An officer with the Transportation Security Administration spotted a 3.5-inch knife taped inside kneepads and wrapped in tinfoil in a carry-on bag at BWI Airport, prompting police ...",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/health/deadly-coronavirus-relative-surfaces-china-no-clear-link-between-patients"
+            "url": "https://www.foxnews.com/travel/dangerous-object-wrapped-tinfoil-kneepads-nabbed-tsa-officers"
         },
         {
-            "headline": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
-            "summary": "Masked gunmen broke into the New Jersey home of ex-U.S. Attorney Craig Carpenito before his dog&apos;s barking and his being armed drove them off, per a report.",
+            "headline": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
+            "summary": "The Trump administration launched a free America.gov tool letting newlyweds in 21 states update their Social Security name change without an office visit.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/masked-gunmen-invade-former-trump-prosecutors-home-wealthy-suburb-flee-after-realizing-hes-armed-report"
-        },
-        {
-            "headline": "Washington Huskies favored to cover in Independence Bowl as Arizona State loses key players",
-            "summary": "Arizona State&apos;s top wideouts opted out, and the betting case grows for the Washington Huskies to cover -9.5 in today&apos;s college football Bowl Games.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick/washington-huskies-favored-cover-independence-bowl-arizona-state-loses-key-players"
+            "url": "https://www.foxnews.com/politics/trump-admin-cuts-red-tape-newlyweds-free-tool-simplify-last-name-changes"
         },
         {
             "headline": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
@@ -291,39 +283,47 @@
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/sports/canadian_hockey_players_-generic_jerseys_world_juniors-9.7471934?cmp=rss"
+            "url": "https://www.cbc.ca/sports/hockey/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934?cmp=rss"
         },
         {
-            "headline": "Muslim woman says alleged hate incident in Fort McMurray shattered her sense of safety",
-            "summary": "A Muslim woman says she sees her Fort McMurray community differently after being threatened and berated with racial slurs in a grocery store parking lot.",
+            "headline": "'Je me souviens' or 'Maîtres chez nous'? Quebec premier says licence plate slogan should change",
+            "summary": "In a recent interview, Quebec Premier Paul St-Pierre Plamondon said he had a better idea for the province's licence plate slogan, which has been \"Je me souviens,\" meaning \"I rememb...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/edmonton/alta-muslim-attack-9.7471483?cmp=rss"
+            "url": "https://www.cbc.ca/player/play/9.7472577?cmp=rss"
         },
         {
-            "headline": "Ottawa's AI course for average Canadians is the length of The Great Gatsby",
-            "summary": "In the age of short attention spans and endless online videos, the federal government's new AI literacy course for average Canadians is virtually all text.",
+            "headline": "Donut the cat has world's loudest meow, but his owners say he 'can do no wrong'",
+            "summary": "At first, Liam Gannon thought all cats screamed and shrieked with a thunderous fury whenever they wanted something. But it turns out, Donut is particularly loud. As in, Guinness Wo...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/business/government-ai-course-9.7470896?cmp=rss"
+            "url": "https://www.cbc.ca/radio/asithappens/donut-loudest-meow-9.7472305?cmp=rss"
         },
         {
-            "headline": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
-            "summary": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in F...",
+            "headline": "Trump is caught between China and Congress on chip control bill",
+            "summary": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss"
         },
         {
-            "headline": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library",
-            "summary": "Democratic lawmakers questioned on Monday the legal basis for the reported sale of the Red Cross headquarters by U.S. President Donald Trump's administration to the Republican lead...",
+            "headline": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
+            "summary": "A Manitoba official's testimony shows barring Tesla from an electric vehicle rebate was chiefly driven by \"personal animus against Elon Musk,\" the company's legal team argues.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949?cmp=rss"
+        },
+        {
+            "headline": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+            "summary": "While the maker of Prometrium says it has found no issues with the pill, women whose disruptive menopausal symptoms have suddenly returned while taking the medication are demanding...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171?cmp=rss"
         }
     ],
     "latin-america": [
@@ -350,17 +350,17 @@
                 "mercopress.com"
             ],
             "url": "https://en.mercopress.com/2026/12/22/falklands-mla-says-argentina-seeks-to-undermine-islands-trade-links-with-chile?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Falklands ship row derails Chile-Argentina energy summit",
-            "summary": "\n\t   \t      \n\t         The dispute over the voyage of the Chilean cargo ship Danstar from Punta Arenas to the Falkland Islands has begun to affect the bilateral agenda between Chil...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
         }
     ],
     "east-asia": [
+        {
+            "headline": "Source of Mers virus cases in China remains unexplained",
+            "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
             "summary": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
@@ -420,6 +420,22 @@
     ],
     "south-asia": [
         {
+            "headline": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
+            "summary": "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece"
+        },
+        {
+            "headline": "Cyberattack downs India Meteorological Department websites for nearly a week",
+            "summary": "The mausam.gov.in site was inaccessible for almost a week; landing page restored late on Monday night, alternate sites being used; series of cyber attacks against websites of publi...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
+        },
+        {
             "headline": "Telangana to aim for hosting bigger sporting events: Revanth Reddy",
             "summary": "State’s medal tally crosses 40 at Khelo India Games; Chief Minister says Young India Sports University will groom future Olympic medallists",
             "sources": [
@@ -442,30 +458,6 @@
                 "thehindu.com"
             ],
             "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizags-medical-clowns-to-perform-at-mumbais-kala-ghoda-festival/article71845936.ece"
-        },
-        {
-            "headline": "Farmers’ outfits to consult Opposition parties on joint protests against FTAs",
-            "summary": "Terming the FTAs and India-United States Interim Bilateral Trade Agreement anti-national, SKM leaders say the Union government must not sign them without discussions in Parliament ...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/farmers-outfits-to-consult-opposition-parties-on-joint-protests-against-ftas/article71846238.ece"
-        },
-        {
-            "headline": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia, no injuries reported",
-            "summary": "Govt. is continuously monitoring the situations to ensure safety of Indian seafarers, Shipping Minister says",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece"
-        },
-        {
-            "headline": "Cyber attack downs India Meteorological department website for almost a week",
-            "summary": "The mausam.gov.in site was inaccessible for almost a week; landing page restored late on Monday night, alternate sites being used; series of cyber attacks against websites of publi...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
         }
     ],
     "europe": [
@@ -476,6 +468,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "What we know about Ukraine's new ballistic missile",
+            "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -524,14 +524,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-            "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -632,7 +624,7 @@
     ],
     "middle-east": [
         {
-            "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
             "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
             "sources": [
                 "feeds.bbci.co.uk"
@@ -956,6 +948,14 @@
     ],
     "oceania": [
         {
+            "headline": "Kerr to rejoin Chelsea - just six months after leaving",
+            "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
             "summary": "Victoria's newly elected Liberal government campaigned on a promise to repeal the treaty within its first 100 days.",
             "sources": [
@@ -994,14 +994,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Former Bachelor Australia star pleads guilty to strangling wife",
-            "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "A year on from Bondi shooting, a divided Australia looks for hope",
