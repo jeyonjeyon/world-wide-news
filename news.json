@@ -1,8 +1,24 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-23 18:57:57 UTC"
+        "last_updated": "2026-12-24 00:17:00 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+            "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostiliti...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+        },
+        {
+            "headline": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+            "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beg...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
+        },
         {
             "headline": "UN chief: ‘Choose peace’ as millions face war this holiday season",
             "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people ar...",
@@ -36,6 +52,14 @@
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
         },
         {
+            "headline": "UN80: What’s changed, what’s next and why UN reform matters",
+            "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation acr...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169052"
+        },
+        {
             "headline": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
             "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination...",
             "sources": [
@@ -45,7 +69,7 @@
         },
         {
             "headline": "Catherine Pollard: A career behind the scenes at the United Nations",
-            "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a ...",
+            "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
             "sources": [
                 "news.un.org"
             ],
@@ -138,144 +162,128 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
-        },
-        {
-            "headline": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-            "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such chi...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
-        },
-        {
-            "headline": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-            "summary": "UN&nbsp;peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the&nbsp;Security Counc...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
-        },
-        {
-            "headline": "Internet Governance Forum closes with call for inclusive, accountable AI",
-            "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169032"
         }
     ],
     "north-america": [
         {
-            "headline": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
-            "summary": "Sen. Rand Paul&apos;s Festivus report flags prison yoga, beagle studies and &quot;wine mom&quot; research as he claims over $2 trillion in federal waste and fraud.",
+            "headline": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
+            "summary": "Retired UFC star Dustin Poirier claimed he has &quot;irreversible damage&quot; to his brain after his 18-year fighting career in UFC, where he had three knockout losses.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report"
+            "url": "https://www.foxnews.com/outkick-sports/retired-ufc-fighter-dustin-poirier-irreversible-damage-brain-years-fighting"
         },
         {
-            "headline": "Taliban provides proof of American's death after years of denying knowledge of his fate",
-            "summary": "U.S. DNA testing confirms the death of Afghan American Mahmood Shah Habibi, missing since 2022, as his family calls for the return of his remains and accountability from the Taliba...",
+            "headline": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
+            "summary": "Rob Manfred claims Major League Baseball has lost money for seven straight seasons, yet the league reported record revenues just months earlier.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate"
+            "url": "https://www.foxnews.com/outkick-sports/major-league-baseball-misleading-fans-league-losing-money-record-revenues"
         },
         {
-            "headline": "Homeless population becomes unlikely hurdle for presidential library of America’s record vote-getter",
-            "summary": "The Biden Foundation&apos;s plan for Joe Biden&apos;s presidential library inside the Wilmington Public Library faces pushback from the board over homeless patrons.",
+            "headline": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
+            "summary": "The DOJ alleges a worker at Rhode Island&apos;s Providence Overdose Prevention Center told a caller posing as pregnant she could use heroin inside the site.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/bidens-troubled-presidential-library-bid-hits-unlikely-roadblock-over-citys-homeless-population"
+            "url": "https://www.foxnews.com/politics/doj-sues-rhode-island-injection-site-allegations-allows-pregnant-women-use-heroin"
         },
         {
-            "headline": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off",
-            "summary": "Amazon&apos;s Winter Sale cuts prices up to 65% off until Jan. 11. Deals include $200 off the Dyson AirWrap, a $10 Hanes hoodie, $25 off the newest AirPods and more.",
+            "headline": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
+            "summary": "NASA Administrator Jared Isaacman says the Space Force must protect astronauts and lunar activity as China and Russia deploy military assets in space.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/deals/amazon-winter-sale"
+            "url": "https://www.foxnews.com/us/nasa-chief-says-space-force-guard-lunar-base-space-grows-less-peaceful"
         },
         {
-            "headline": "Some Detroiters want their city to follow Evanston, Ill., in issuing $25,000 reparations checks to Blacks",
-            "summary": "Detroit residents back $25,000 reparations payments as Evanston, Illinois&apos; pioneering program faces a Justice Department challenge over race-based payouts.",
+            "headline": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+            "summary": "President Donald Trump signed two resolutions striking down California Air Resources Board vessel rules that Republicans say cost $4.8 billion.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/detroiters-want-city-follow-evanston-illinois-issuing-25000-reparations-checks-blacks"
+            "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues"
         },
         {
-            "headline": "Brazen pickpockets target popular destination as crime wave hits US tourist hubs",
-            "summary": "The U.S. pickpocketing capital isn&apos;t New York City. Austin, Texas topped a new study with the nation&apos;s highest rate in 2025. Nashville, another tourist hub, came in secon...",
+            "headline": "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
+            "summary": "Bobby Shantz, the 5-foot-6 lefty who won the 1952 American League MVP and the first pitcher to win the Gold Glove Award, has died at 101 in Pennsylvania.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/travel/brazen-pickpockets-target-popular-destination-crime-wave-hits-us-tourist-hubs"
+            "url": "https://www.foxnews.com/outkick-sports/bobby-shantz-last-surviving-philadelphia-athletics-player-1952-al-mvp-dead-101"
         },
         {
-            "headline": "Columbia students react to anti-Israel group accusing Darializa Chevalier of 'stolen valor'",
-            "summary": "Columbia University Apartheid Divestment accused Rep.-elect Darializa Chevalier of &quot;stolen valor&quot; over her Gaza Solidarity Encampment organizer claims.",
+            "headline": "Didn't get what you wanted? Here's what to spend your holiday money on",
+            "summary": "Shop winter-weather must-haves, plus items to spend your holiday money on.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/columbia-students-react-anti-israel-group-accusing-darializa-chevalier-stolen-valor"
+            "url": "https://www.foxnews.com/deals/fox-news-deals-newsletter-december-27"
         },
         {
-            "headline": "Remains found in trash bag believed to be 3-year-old Massachusetts girl last seen a year ago",
-            "summary": "Human remains found in a trash bag in a towed vehicle are believed to be those of Isla Walsh, as cadaver dogs narrowed a search of over 8,000 vehicles.",
+            "headline": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+            "summary": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/remains-found-trash-bag-believed-3-year-old-massachusetts-girl-last-seen-year-ago"
+            "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight"
         },
         {
-            "headline": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
-            "summary": "The Independence Bowl in Shreveport, Louisiana, saw pyrotechnics leave the press box staring at a wall of smoke as Arizona State faced Washington.",
+            "headline": "NFL influencer Annie Agar goes Christmas caroling, J.J. Watt's $1,500 jacket causes a stir & holiday dogs!",
+            "summary": "Nightcaps digs into Annie Agar&apos;s family Christmas caroling, J.J. Watt&apos;s $1,495 sheepskin jacket backlash, and White Elephant plans before Christmas Eve.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/independence-bowl-beautiful-disaster-proved-simply-cannot-quit-bowl-season"
+            "url": "https://www.foxnews.com/outkick-sports/nfl-influencer-annie-agar-christmas-caroling-jj-watt-1500-jacket-holiday-dogs"
         },
         {
-            "headline": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-            "summary": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
+            "headline": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+            "summary": "The Trump administration says 36,000 truck drivers were sidelined over failed English proficiency requirements, part of a crackdown on foreign truckers.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+            "url": "https://www.foxnews.com/politics/trump-admin-sidelines-36000-truckers-failed-english-proficiency-requirements-safety-crackdown"
+        },
+        {
+            "headline": "MLB responds to Congress with detailed letter about it's reasoning for a labor stoppage",
+            "summary": "Major League Baseball Commissioner Rob Manfred told Congress in a detailed letter the league&apos;s motives for imposing a lockout on the MLBPA.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/outkick-sports/mlb-responds-congress-detailed-letter-reasoning-labor-stoppage"
+        },
+        {
+            "headline": "Joe Rogan questions socialist LA mayor’s mostly-female hires, compares ‘girl power’ to ‘White power’",
+            "summary": "Joe Rogan questioned whether gender shaped Los Angeles Mayor Nithya Raman&apos;s first seven senior appointments, saying he suspects it played a role.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/media/joe-rogan-questions-socialist-la-mayors-mostly-female-hires-compares-girl-power-white-power"
+        },
+        {
+            "headline": "The NFL's lackluster schedule during Christmas week is a disservice to all football fans",
+            "summary": "The NFL&apos;s five-day Christmas stretch features Packers-Bears and Bills-Broncos, but Bengals-Colts and Commanders-Vikings highlight a weak weekend slate.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/outkick-sports/nfl-lackluster-schedule-christmas-week-disservice-football-fans"
+        },
+        {
+            "headline": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+            "summary": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss"
         },
         {
             "headline": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-            "summary": "",
+            "summary": "Foreign Affairs Minister Anita Anand has confirmed a Russian drone strike in Kyiv on Tuesday damaged a building housing Canadian government accommodations, but all staff are \"safe ...",
             "sources": [
                 "rss.cbc.ca"
             ],
             "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss"
-        },
-        {
-            "headline": "Pentagon bars Canada from 2 low-level military exercises, general says",
-            "summary": "",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/politics/canada-us-military-exercises-pentagon-ban-9.7472232?cmp=rss"
-        },
-        {
-            "headline": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
-            "summary": "Parent company Rogers says it is taking steps to clear the credit file of an Ottawa woman who has been dealing with identity-fraud issues for nearly 18 months, after confirming tha...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/business/identity-fraud-fido-rogers-transunion-equifax-9.7472473?cmp=rss"
-        },
-        {
-            "headline": "Psych assessment team says man accused of murder, storing body parts in bins mentally unfit to stand trial",
-            "summary": "The team assessing the mental state of a Calgary man accused — along with his wife — of murdering a woman, dismembering her and storing her body in plastic containers, has conclude...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/calgary/michael-helen-lee-rachel-victim-murder-skyview-ranch-fitness-results-9.7473178?cmp=rss"
         },
         {
             "headline": "4 youths accused of killing 16-year-old Calgary boy to go on trial for 1st-degree murder",
@@ -286,6 +294,22 @@
             "url": "https://www.cbc.ca/news/canada/calgary/carter-spivak-villeneuve-murder-victim-teens-charged-prelim-decision-murder-9.7473259?cmp=rss"
         },
         {
+            "headline": "What is Tibb’s Eve, N.L.’s unique Christmas holiday?",
+            "summary": "December 23, the eve of Christmas Eve, is known locally as Tibb’s Eve. It’s a night for celebrations and libations. The drink de rigeur is Christmas slush, a frosty blend of citrus...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-tibbs-eve-9.7471693?cmp=rss"
+        },
+        {
+            "headline": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+            "summary": "The Bank of Canada's top decision-makers were resolute about their decision to deliver a second consecutive interest rate hike to close out 2026, even as falling global oil prices ...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/business/bank-of-canada-interest-rate-deliberations-9.7473661?cmp=rss"
+        },
+        {
             "headline": "Reality TV star Bam Margera arrested for suspected DUI at Florida gas station",
             "summary": "Brandon Cole Margera, better known as Bam from the reality TV series Jackass, was arrested at a Circle K gas station in Marion County, Fla., on Tuesday, after police received repor...",
             "sources": [
@@ -294,36 +318,12 @@
             "url": "https://www.cbc.ca/news/entertainment/bam-margera-dui-9.7473333?cmp=rss"
         },
         {
-            "headline": "Movie mania was so back in 2026. That's good news for theatres",
-            "summary": "Movie fans flocked to the silver screen in 2026, putting the film industry on track for its best year since the pandemic. That's made it a lucrative year for movie theatres — inclu...",
+            "headline": "Plan bee: Alberta MP proposes private member's bill aimed at protecting Canadian honey industry",
+            "summary": "Alberta MP Arnold Viersen is proposing a bill to combat the import of adulterated honey.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/business/movie-theatre-profits-cineplex-2026-9.7472476?cmp=rss"
-        },
-        {
-            "headline": "Gift a hike, reuse old calendars: Simple ways to make your holiday celebrations more sustainable",
-            "summary": "The holidays can leave behind piles of wrapping paper, packaging, food scraps and other waste. Here are ways to celebrate the holidays more sustainably without sacrificing the fest...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/british-columbia/holiday-waste-renewable-green-sustainability-9.7472151?cmp=rss"
-        },
-        {
-            "headline": "Historians question Stephen Harper book's treatment of Idle No More",
-            "summary": "Stephen Harper's recently released memoir is raising discussion among scholars over its defence of his Indigenous policies and references to Indigenous issues — or in at least one ...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266?cmp=rss"
-        },
-        {
-            "headline": "In pain? Sad music could help you feel better, study finds",
-            "summary": "A recent study from McGill University explores the effectiveness of music to relieve physical pain. It adds to the growing body of research that aims to explain how music can be us...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/health/music-pain-mcgill-research-9.7467985?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/edmonton/honey-bill-arnold-viersen-9.7473589?cmp=rss"
         }
     ],
     "latin-america": [
@@ -353,6 +353,14 @@
         }
     ],
     "east-asia": [
+        {
+            "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+            "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Source of Mers virus cases in China remains unexplained",
             "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
@@ -386,14 +394,6 @@
             "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-            "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
             "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
             "sources": [
@@ -412,28 +412,28 @@
     ],
     "south-asia": [
         {
+            "headline": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+            "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January ...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece"
+        },
+        {
+            "headline": "Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report",
+            "summary": "Driver Sanjay to be produced before court on Thursday after two days of police custody; pregnant woman and her newborn remain critical, while two other patients at HAHC Hospital ar...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/cities/Delhi/delhi-dtc-bus-crash-probe-focuses-on-speed-as-cctv-footage-raises-questions-over-preliminary-report/article71849689.ece"
+        },
+        {
             "headline": "Telangana govt., ElevenLabs ink pact for Voice AI Telugu services",
             "summary": "T-Hub facilitated the partnership under which startups get to work with models that perform across Indian languages, backed by credits and technical expertise from ElevenLabs",
             "sources": [
                 "thehindu.com"
             ],
             "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-govt-elevenlabs-ink-pact-for-voice-ai-telugu-services/article71849358.ece"
-        },
-        {
-            "headline": "No fundamental difference between world religions: NSA Doval",
-            "summary": "A ‘Delhi declaration: A commitment to dialogue, dignity and peace’ was issued at the global conference",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/no-fundamental-difference-between-world-religions-nsa-doval/article71850158.ece"
-        },
-        {
-            "headline": "Allahabad High Court grants bail to activists incarcerated for eight months in Noida workers’ protest cases",
-            "summary": "Seven activists have been granted bail in their 24 pending applications. Another activist had been granted bail in all cases earlier this month. The U.P. Police has charged them al...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece"
         }
     ],
     "europe": [
@@ -550,6 +550,14 @@
             "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+            "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+        },
+        {
             "headline": "\"Carol of the bells\" returns to Kyiv",
             "summary": "In Ukraine, one Christmas tune has taken on a special significance. Carol of the Bells was written by Ukrainian composer Mykola Leontovych, who based it on a traditional folk chant...",
             "sources": [
@@ -588,17 +596,17 @@
                 "france24.com"
             ],
             "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
-        },
-        {
-            "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-            "summary": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture of...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves"
         }
     ],
     "middle-east": [
+        {
+            "headline": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+            "summary": "Akram al-Abdullah controlled the notorious prison, which Amnesty International called the \"human slaughterhouse\", for three years.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
             "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
@@ -638,14 +646,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Iran wakes up to third national shutdown in a month",
-            "summary": "It comes as Iran suffers one of its most severe gas shortages in recent memory.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -924,6 +924,14 @@
     ],
     "oceania": [
         {
+            "headline": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+            "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Australian MPs to get duress alarms, increased security after Helen Haines attack",
             "summary": "Politicians have been raising concerns about security, saying the febrile political climate has them living in fear.",
             "sources": [
@@ -970,14 +978,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "A year on from Bondi shooting, a divided Australia looks for hope",
-            "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
