@@ -1,23 +1,31 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-26 05:46:59 UTC"
+        "last_updated": "2026-12-26 14:52:53 UTC"
     },
     "globalOverview": [
         {
-            "headline": "China warns of global economic chaos over US chip law",
-            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+            "headline": "Japan's defence minister admits failures over soldier's death",
+            "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Al Jazeera network banned from operating in Pakistan",
+            "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -28,12 +36,20 @@
             "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Japan's defence minister admits communication failures in soldier's death",
-            "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+            "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "China warns of global economic chaos over US chip law",
+            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
@@ -94,148 +110,164 @@
     ],
     "north-america": [
         {
-            "headline": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-            "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push &quot;performative political theatre.&quot;",
+            "headline": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
+            "summary": "Pamela Smart&apos;s lawyer Mark Sisti says she&apos;s serving life without parole for the 1990 murder of Gregory Smart simply because she refused a plea deal.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+            "url": "https://www.foxnews.com/us/pamela-smart-lawyer-says-one-choice-left-her-prison-life-while-teens-all-free-murder-case"
         },
         {
-            "headline": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-            "summary": "Christian Concern warns &quot;Silent Night&quot; and &quot;O Come All Ye Faithful&quot; may vanish from Scottish school assemblies under new guidance on religious observance.",
+            "headline": "Why America needs the Sentinel ICBM to counter China's nuclear buildup",
+            "summary": "The Air Force&apos;s Sentinel ICBM just cleared a major hurdle. As China races toward 1,500 nuclear warheads, America can&apos;t afford to let Democrats in Congress slow it down.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns"
+            "url": "https://www.foxnews.com/opinion/sentinel-icbm-green-light-china-races-expand-nuclear-arsenal"
         },
         {
-            "headline": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
-            "summary": "An inflatable Rudolph crashed a WAVY live shot at a busy Norfolk airport, saying the Pittsburgh Steelers need to fire Mike McCarthy. Merry Christmas.",
+            "headline": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+            "summary": "The USS Hershel &quot;Woody&quot; Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/inflatable-rudolph-red-nosed-reindeer-wants-steelers-coach-mike-mccarthy-fired"
+            "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
         },
         {
-            "headline": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-            "summary": "Cuba is reportedly conducting air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.",
+            "headline": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+            "summary": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+            "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
         },
         {
-            "headline": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-            "summary": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
+            "headline": "More Americans die of heart attacks on these 3 holiday dates, research shows",
+            "summary": "Heart attack deaths peak around the holidays, with the American Heart Association reporting cardiac deaths highest on Dec. 25, Dec. 26 and Jan. 1.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+            "url": "https://www.foxnews.com/health/more-americans-die-heart-attacks-3-holiday-dates-research-shows"
         },
         {
-            "headline": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-            "summary": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+            "headline": "Broadcast networks’ 2026 anti-Trump meltdown: Late-night attacks and anchor bias",
+            "summary": "Stephen Colbert and Jimmy Kimmel led a year of anti-Trump rhetoric on the broadcast networks, from ICE attacks in Minneapolis to jokes about Trump&apos;s death.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
+            "url": "https://www.foxnews.com/opinion/broadcast-networks-2026-anti-trump-meltdown-late-night-attacks-anchor-bias"
         },
         {
-            "headline": "Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'",
-            "summary": "Natanya Ross says she walked away from acting on &quot;The Secret World of Alex Mack&quot; so she could use heroin freely, escaping Hollywood&apos;s &apos;90s chaos.",
+            "headline": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+            "summary": "Supreme Court Justice Ketanji Brown Jackson&apos;s Japan wallet analogy in the birthright citizenship case drew fire from John Sauer over jurisdiction.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/entertainment/former-nickelodeon-star-quit-acting-do-drugs-freely-is-there-adult-anywhere"
+            "url": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns"
         },
         {
-            "headline": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
-            "summary": "Victor Wembanyama delivered 41 points, 13 rebounds and two blocks as the San Antonio Spurs spoiled Christmas Day for the Knicks at Madison Square Garden.",
+            "headline": "Inside a nonpartisan push to stop 'fast food' anti-Israel TikTok myths from infecting Congress",
+            "summary": "Heather Johnston says misinformation about Israel threatens the U.S.-Israel alliance as the 120th Congress convenes, with a guide tackling genocide claims.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks"
+            "url": "https://www.foxnews.com/media/nonpartisan-push-stop-fast-food-anti-israel-tiktok-myths-infecting-congress"
         },
         {
-            "headline": "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
-            "summary": "Regan Hutsell says joining the Radio City Rockettes at 18 was her hardest challenge yet, establishing the grit that carried her to the Miss America crown.",
+            "headline": "BMW design team helps develop stair-climbing AI wheelchair",
+            "summary": "PixelWerks says its AI electric wheelchair could climb stairs using robotic legs and LiDAR, reaching up to 50 miles per charge at 20 to 24 mph.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/entertainment/ex-rockette-crowned-miss-america-2027-faith-saved-injury-secret-eating-disorder-battle"
+            "url": "https://www.foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair"
         },
         {
-            "headline": "BetMGM Christmas Day Odds Flash: Get the Best Odds All Day on NFL and NBA + $1500 Bonus With Code FOXNEWS",
-            "summary": "BetMGM&apos;s Christmas Day odds for every NFL and NBA game, plus First Bet Cover up to $1,500 with bonus code FOXNEWS.",
+            "headline": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+            "summary": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-christmas-day-odds-flash-get-best-odds-all-day-nfl-nba-1500-bonus-code-foxnews"
+            "url": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026"
         },
         {
-            "headline": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
+            "headline": "Santa missed a few things? Save up to 76% on what you really wanted",
+            "summary": "Put your Christmas gift cards to good use with gifts for yourself, from tech and kitchen upgrades to fitness gear, winter fashion and more.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/deals/best-christmas-gifts-give-yourself"
+        },
+        {
+            "headline": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+            "summary": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
+        },
+        {
+            "headline": "Rogers warns customer data may have been accessed in cybersecurity incident",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
         },
         {
-            "headline": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
-            "summary": "A Nova Scotia man discovered what may be the oldest fossilized pine cones near Avalon, N.S.",
+            "headline": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+            "summary": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation ab...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss"
         },
         {
-            "headline": "Using drones to grab whale snot is a new frontier in animal ecology",
-            "summary": "A new study shows how flying drones through whale 'blow' can reveal genetic information without posing a risk to the animals.",
+            "headline": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
+            "summary": "This year marks 250 years since the siege of Fort Cumberland in late 1776 that helped decide whether Nova Scotia would join the American Revolution.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887?cmp=rss"
         },
         {
-            "headline": "Ovechkin's long, awkward goodbye plus 8 other hockey stories to watch in 2027",
-            "summary": "The league's all-time goal king has been greeted warmly in most markets. But there have also been protests — including in Ottawa and Edmonton — because of his support for Russian P...",
+            "headline": "How to limit your kids' screen time over the holidays",
+            "summary": "A pediatric occupational therapist says parents feeling guilty over allowing their kids too much screen time shouldn't focus on hard limits — but rather make sure to explore other ...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/sports/2027_hockey_questions_and_storylines-9.7472251?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/british-columbia/screen-time-holidays-christmas-children-9.7449369?cmp=rss"
         },
         {
-            "headline": "Canada, U.K. and U.S. call for release of jailed activist Jimmy Lai after news of his hospitalization",
-            "summary": "Canada, the U.K. and U.S. are calling for the release of jailed media mogul and activist Jimmy Lai after learning of his hospitalization on Dec. 23 from the Financial Times and Hon...",
+            "headline": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
+            "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/hamilton/jimmy-lai-hospitalized-9.7474254?cmp=rss"
+            "url": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss"
         },
         {
-            "headline": "AI chatbots abandon sound medical advice when patients push back, study finds",
-            "summary": "When AI chatbots answer health queries, how good are they at sticking to safe medical advice if users don’t like what they hear? A new study found the leading models cave under pre...",
+            "headline": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+            "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss"
         },
         {
-            "headline": "Federal labour board paves way for hearing on remote work for public servants",
-            "summary": "In a preliminary decision, the Federal Public Sector Labour Relations and Employment Board says it has jurisdiction to hear the union's allegations the government used its authorit...",
+            "headline": "Here are some of 2026's best video games, from indie surprises to blockbuster sequels",
+            "summary": "2026 saw standout video games of all sizes and genres, from comfy all-ages romps to mature-rated spectacles.\nHere are some of the best, as chosen by CBC gaming enthusiasts.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/politics/labour-board-prelim-hearing-9.7474519?cmp=rss"
+            "url": "https://www.cbc.ca/news/entertainment/best-video-games-2026-9.7456401?cmp=rss"
         },
         {
-            "headline": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
-            "summary": "An Air New Zealand flight from Vancouver to Auckland has been cancelled after an Air Canada jet hit it while pushing back from its gate at YVR.",
+            "headline": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
+            "summary": "The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newco...",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094?cmp=rss"
+            "url": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss"
         }
     ],
     "latin-america": [
@@ -298,20 +330,28 @@
     ],
     "east-asia": [
         {
+            "headline": "Japan's defence minister admits failures over soldier's death",
+            "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "China warns of global economic chaos over US chip law",
+            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
             "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-            "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Source of Mers virus cases in China remains unexplained",
@@ -328,14 +368,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-            "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -356,18 +388,18 @@
     ],
     "south-asia": [
         {
-            "headline": "India, Nepal committed to taking ties to new heights: Modi",
-            "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+            "headline": "Kanchi Shankaracharya praises Sri City MD for local job creation",
+            "summary": "Addressing a gathering, the senior pontiff acknowledges the efforts undertaken Sri City managing director, calls for need to harmonise economic progress with India’s rich cultural ...",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-shankaracharya-praises-sri-city-md-for-local-job-creation/article71859542.ece"
         }
     ],
     "europe": [
         {
-            "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-            "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+            "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
@@ -470,8 +502,48 @@
             "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Russia restarts strikes across Ukraine",
+            "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been kil...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+        },
+        {
+            "headline": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+            "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends"
+        },
+        {
+            "headline": "Vucic's SNS boycotting presidential vote",
+            "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry pr...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote"
+        },
+        {
+            "headline": "Suspected Russian plane near Porvoo",
+            "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finl...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+        },
+        {
+            "headline": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
+            "summary": "More than 3,000 residential apartment blocks in Kyiv were left without heating in near freezing temperatures after Russia launched an attack \"less than an hour\" after the 48-hour C...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+        },
+        {
             "headline": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
-            "summary": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless ...",
+            "summary": "Britain's King Charles III warned that new technologies must not be allowed to \"eclipse\" the \"light of humanity\" and described the desire to help those in need as \"the very essence...",
             "sources": [
                 "france24.com"
             ],
@@ -484,46 +556,6 @@
                 "france24.com"
             ],
             "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
-        },
-        {
-            "headline": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-            "summary": "The 48-hour Christmas truce between Russia and Ukraine came to an end at 2101 GMT Friday after both sides avoided launching large-scale attacks but reported violations. Moscow and ...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
-        },
-        {
-            "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-            "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday c...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas"
-        },
-        {
-            "headline": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
-            "summary": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the w...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
-        },
-        {
-            "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-            "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour cea...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
-        },
-        {
-            "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-            "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad un...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
         }
     ],
     "middle-east": [
@@ -680,15 +712,23 @@
             "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-            "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+            "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+            "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
             "sources": [
                 "aljazeera.com"
             ],
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
         }
     ],
     "africa": [
+        {
+            "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+            "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
         {
             "headline": "Love Is Blind South Africa fuels debate over paying bride prices",
             "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
@@ -696,14 +736,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "The Nairobi roundabout home to 50 churches",
@@ -714,28 +746,20 @@
             "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
             "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Ghana's police deploy drones to tackle festive-season pickpockets",
-            "summary": "The initiative is being tested to cut down on petty crime that often increases during the Christmas period.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cqvgg4n24v48o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-            "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
@@ -848,6 +872,14 @@
                 "allafrica.com"
             ],
             "url": "https://allafrica.com/stories/202612250285.html"
+        },
+        {
+            "headline": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+            "summary": "[SADC] The Southern African Development Community Administrative Tribunal (SADCAT) marked a significant milestone with a Retirement and Swearing-in Ceremony held at the Industrial ...",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202612010304.html"
         }
     ],
     "oceania": [
