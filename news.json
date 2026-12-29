@@ -1,8 +1,24 @@
 {
     "_metadata": {
-        "last_updated": "2026-12-28 18:57:58 UTC"
+        "last_updated": "2026-12-29 02:55:58 UTC"
     },
     "globalOverview": [
+        {
+            "headline": "Afghanistan faces deepening humanitarian crisis in 2027",
+            "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+        },
+        {
+            "headline": "US military attack on Cuba violates international law says UN chief",
+            "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+        },
         {
             "headline": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
             "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Mond...",
@@ -146,184 +162,168 @@
                 "news.un.org"
             ],
             "url": "https://news.un.org/feed/view/en/story/2026/12/1169062"
-        },
-        {
-            "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-            "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
-        },
-        {
-            "headline": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-            "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain aler...",
-            "sources": [
-                "news.un.org"
-            ],
-            "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
         }
     ],
     "north-america": [
         {
-            "headline": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
-            "summary": "The island nation of Malta welcomed a record 4.02 million tourists in 2025, and now visitors face a nightly tourist tax hike of up to 10 euros for private rentals.",
+            "headline": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+            "summary": "A New York City traffic agent accused of rape was detained by immigration officials on Christmas Eve, according to the Department of Homeland Security.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism"
+            "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest"
         },
         {
-            "headline": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
-            "summary": "Cuban Ambassador Ernesto Soberon Guzman denies Cuba built weapons to strike the U.S., calls America the &quot;only aggressor,&quot; and demands emergency U.N. talks.",
+            "headline": "Villanova suspends Devin Royal indefinitely after arrest for driving 143 mph, fleeing police",
+            "summary": "Devin Royal faces two felony counts after Ohio troopers clocked his Corvette at 143 mph on Interstate 70, and Villanova has suspended him indefinitely.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting"
+            "url": "https://www.foxnews.com/outkick-sports/villanova-suspends-devin-royal-indefinitely-arrest-driving-143-mph-fleeing-police"
         },
         {
-            "headline": "Playoff week chaos: Transfer portal extended amid Trump's college sports bill, Rose Bowl storm, CFP showdowns",
-            "summary": "An atmospheric river threatens historic rain at the Rose Bowl, where Texas and Wake Forest arrive for a College Football Playoff quarterfinal in Pasadena.",
+            "headline": "Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16",
+            "summary": "The Kansas City Chiefs handed the San Francisco 49ers just their second loss of the season, as Brock Purdy threw two interceptions in an ugly Week 16 slog.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/playoff-week-chaos-transfer-portal-extended-amid-trumps-college-sports-bill-rose-bowl-storm-cfp-showdowns"
+            "url": "https://www.foxnews.com/outkick-sports/kansas-city-chiefs-reaffirmed-super-bowl-contenders-nfl-ugly-week-16"
         },
         {
-            "headline": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family left outraged",
-            "summary": "Katherine &quot;Katie&quot; Timmerman was fatally shot by a Burns police officer now on administrative leave, as her family says they&apos;ve been kept in the dark.",
+            "headline": "Los Angeles Times reports immigrant smugglers 'struggling' after Trump closed the border",
+            "summary": "The Los Angeles Times faced criticism over a report Monday claiming immigrant smugglers are &quot;struggling&quot; under the Trump administration&apos;s border crackdown.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/woman-traveling-home-christmas-killed-police-officer-mysterious-encounter-family-outraged"
+            "url": "https://www.foxnews.com/media/los-angeles-times-reports-immigrant-smugglers-struggling-after-trump-closed-border"
         },
         {
-            "headline": "Cavaliers look to cover 10.5-point spread against red-hot Celtics in Boston",
-            "summary": "The Cleveland Cavaliers ride a four-game win streak into Boston to face a Celtics team that has won 12 straight, and the pick is Cleveland plus 10.5.",
+            "headline": "After US strikes on Havana, Florida official warns drone danger is far from over",
+            "summary": "Florida Lt. Gov. Jay Collins warns cheap drone warfare threatens the U.S. homeland, saying Havana&apos;s possible hidden stockpiles could have survived the Port of Havana strikes.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/cavaliers-cover-10-5-point-spread-red-hot-celtics-boston"
+            "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over"
         },
         {
-            "headline": "Army vs. Virginia Tech Military Bowl best bets: service academies just don't lose bowl games",
-            "summary": "Military Bowl pick: Army vs. Virginia Tech matches a team that runs the ball incredibly well and a team that fired its defensive coordinator",
+            "headline": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+            "summary": "CENTCOM released video showing U.S. forces destroying an Iranian sea drone suspected of a mine-laying operation in the Strait of Hormuz, a vital oil route.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/army-vs-virginia-tech-military-bowl-best-bets-service-academies-just-dont-lose-bowl-games"
+            "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
         },
         {
-            "headline": "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17",
-            "summary": "Monday Night Football brings the New York Giants and Detroit Lions together in Week 17, with a betting pick on Jahmyr Gibbs&apos; rushing yards and the spread.",
+            "headline": "Former Detroit reparations official wants $1K payments, citing 'post-traumatic slave syndrome, unpaid invoice'",
+            "summary": "Former Detroit Reparations Task Force co-chair Cidney Calloway says $1,000 payments modeled on COVID-19 stimulus checks would start reparations.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-betting/detroit-lions-favored-cover-spread-new-york-giants-monday-night-football-week-17"
+            "url": "https://www.foxnews.com/media/former-detroit-reparations-official-wants-1k-payments-citing-post-traumatic-slave-syndrome-unpaid-invoice"
         },
         {
-            "headline": "Self-driving car with disappearing steering wheel enters production",
-            "summary": "The Tensor Robocar&apos;s disappearing steering wheel folds into the dashboard as production begins in Vietnam, with US deliveries expected in early 2028.",
+            "headline": "Luke Wafle wants out, USC has a contract and college football could have its next legal battle",
+            "summary": "Luke Wafle told USC staff he plans to enter the transfer portal, but a Big Ten contract template could let the Trojans withhold his name from the portal.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/tech/self-driving-car-disappearing-steering-wheel-enters-production"
+            "url": "https://www.foxnews.com/outkick-sports/luke-wafle-wants-out-usc-contract-college-football-next-legal-battle"
         },
         {
-            "headline": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
-            "summary": "The Democratic Socialists of America posted &quot;HANDS OFF CUBA!&quot; after U.S. F-35 jets struck Havana&apos;s port, sparking backlash from conservatives online.",
+            "headline": "Cuban-born MLB stars Yordan Alvarez and Adrian Morejon voice support after US Cuba strikes",
+            "summary": "Astros AL MVP Yordan Alvarez shared Marco Rubio&apos;s message after strikes on Cuba, while Adrian Morejon posted &quot;VIVA CUBA LIBRE!!!&quot; in celebration.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder"
+            "url": "https://www.foxnews.com/outkick-sports/cuban-born-mlb-stars-yordan-alvarez-adrian-morejon-voice-support-us-cuba-strikes"
         },
         {
-            "headline": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
-            "summary": "The White House backs a uniform federal AI framework as states push their own rules, while Brad Carson demands mandatory safety standards and enforcement.",
+            "headline": "ParlayPlay promo code FOXNEWS: $100 deposit match + a free pick ahead of Lions vs Giants",
+            "summary": "ParlayPlay promo code FOXNEWS unlocks a 100% deposit match up to $100 plus a $5 free entry for Lions vs Giants on Monday Night Football.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight"
+            "url": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-match-free-pick-ahead-lions-vs-giants"
         },
         {
-            "headline": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
-            "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
+            "headline": "Best sportsbook promo codes for Lions vs Giants on Monday Night Football: $2000+ available in new promos",
+            "summary": "The best sportsbook promo codes for Lions vs Giants on Monday Night Football, with more than $2,000 in bonuses from BetMGM, Fanatics, FanDuel, bet365 and Betr.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january"
+            "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promo-codes-lions-vs-giants-monday-night-football-2000-available-new-promos"
         },
         {
-            "headline": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
-            "summary": "Minutes after U.S. F-35 jets struck the Port of Havana, the DSA posted &quot;HANDS OFF CUBA!&quot; as socialist groups rushed to mobilize protests in a dozen cities.",
+            "headline": "FLASHBACK: California DSA mayor of ‘media capital of the world’ calling for a ‘policeless state’",
+            "summary": "Burbank California Mayor Konstantine Anthony&apos;s previous call for &quot;policeless state&quot; in Fox News Digital interview resurfaces as democratic socialists claim a City Co...",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/us-strikes-havana-dsa-singham-funded-network-activate-hands-off-cuba-protest"
+            "url": "https://www.foxnews.com/media/flashback-california-dsa-mayor-media-capital-world-calling-policeless-state"
         },
         {
-            "headline": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
-            "summary": "President Donald Trump defended U.S. military strikes against Cuba, citing threats to American national security and Havana&apos;s ties to U.S. adversaries, as experts weighed the ...",
+            "headline": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry for Lions vs Giants",
+            "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Lions vs Giants on Monday Night Football.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation"
+            "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-lions-vs-giants"
         },
         {
-            "headline": "President Trump ordered strikes on Cuba. America’s bigger test now lies ahead",
-            "summary": "I warned Sunday that limited strikes on Cuba could come, and Donald Trump&apos;s forces hit Havana military facilities as Miguel Díaz-Canel reports an injury.",
+            "headline": "BetMGM bonus code FOXNEWS covers your first Lions vs Giants bet up to $1500",
+            "summary": "BetMGM bonus code FOXNEWS covers new users&apos; first Lions vs Giants bet up to $1,500 on Monday Night Football at Ford Field on ESPN and ABC.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/president-trump-ordered-strikes-cuba-americas-bigger-test-lies-ahead"
+            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-lions-vs-giants-bet-up-1500"
         },
         {
-            "headline": "NASCAR driver who gave Dale Earnhardt a shot dies, fans stunned by owner's admission & race wife plays in snow",
-            "summary": "NASCAR lost Henley Gray at 93, the independent owner who loaned his car to Dale Earnhardt for just the fourth Cup Series start of his legendary career.",
+            "headline": "'The View' host Ana Navarro warns Trump critics to remember Cuban suffering, saying 'there's two sides'",
+            "summary": "&quot;The View&quot; co-host Ana Navarro said there are &quot;two sides&quot; to the Cuba issue, urging critics of the Trump administration to also condemn the Cuban regime.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/nascar-driver-gave-dale-earnhardt-shot-dies-fans-stunned-owner-admission-race-wife-plays-snow"
+            "url": "https://www.foxnews.com/media/view-host-ana-navarro-warns-trump-critics-remember-cuban-suffering-saying-theres-two-sides"
         },
         {
-            "headline": "Colosseum 'ghost' hole review reopens debate about the emperor Rome tried to erase",
-            "summary": "3D laser scans of a Colosseum marble block suggest a 2,000-year-old inscription may honor Domitian, not Vespasian and Titus, challenging a 1990s theory.",
+            "headline": "After the Dianna Russini saga, Mike Vrabel is complaining that NFL insiders don't call him enough",
+            "summary": "After a spring spent fielding questions about Dianna Russini, Mike Vrabel is wrapping up 2026 with a complaint about how seldom NFL insiders call him.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/travel/colosseum-ghost-hole-review-reopens-debate-about-emperor-rome-tried-erase"
+            "url": "https://www.foxnews.com/outkick-sports/dianna-russini-saga-mike-vrabel-complaining-nfl-insiders-dont-call-enough"
         },
         {
-            "headline": "Trump defends U.S. strikes on Cuba as UN condemns attack",
+            "headline": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss"
         },
         {
-            "headline": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+            "headline": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+            "summary": "Global Affairs Canada confirmed news of the death of a Canadian in Mexico in a statement Monday. The federal department also said it was aware that three Canadian citizens had been...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss"
+        },
+        {
+            "headline": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
+            "summary": "Maddox Schultz scored three times and added an assist as Canada trounced Latvia 8-1 at the world junior hockey championship Monday.",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887?cmp=rss"
+        },
+        {
+            "headline": "U.S. strikes on Cuba bring duelling demonstrations in Ottawa",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss"
-        },
-        {
-            "headline": "She used to do manicures. Now she's building Canada's nuclear future",
-            "summary": "Canada's nuclear industry needs tens of thousands of new workers over the next 25 years as it grapples with a slew of new builds and refurbishments, a coming wave of retirements an...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss"
-        },
-        {
-            "headline": "Why Canada was 'that girl' in 2026",
-            "summary": "Here's a look at the defining Canadian pop culture moments that had the world talking in 2026.",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/entertainment/canada-pop-culture-2026-heated-rivalry-nathan-fielder-9.7461250?cmp=rss"
+            "url": "https://www.cbc.ca/news/canada/ottawa/us-strikes-cuba-ottawa-demonstrations-9.7475760?cmp=rss"
         }
     ],
     "latin-america": [
@@ -370,6 +370,14 @@
     ],
     "east-asia": [
         {
+            "headline": "Japan executes man who stabbed 19 people to death in a care home",
+            "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Japan's defence minister admits failures over soldier's death",
             "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
             "sources": [
@@ -410,7 +418,24 @@
             "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
         }
     ],
-    "south-asia": [],
+    "south-asia": [
+        {
+            "headline": "Sheikh Hasina cleared Indian immigration on her own passport",
+            "summary": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic pas...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece"
+        },
+        {
+            "headline": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+            "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece"
+        }
+    ],
     "europe": [
         {
             "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -525,6 +550,14 @@
             "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Thousands rally in Europe against US strikes on Cuba",
+            "summary": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\".",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba"
+        },
+        {
             "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
             "summary": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukraini...",
             "sources": [
@@ -563,14 +596,6 @@
                 "france24.com"
             ],
             "url": "https://www.france24.com/en/voting-underway-in-serbia"
-        },
-        {
-            "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-            "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truce...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
         }
     ],
     "middle-east": [
@@ -745,6 +770,14 @@
             "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Brilliant Bedingham leaves England needing history",
+            "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
             "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
             "sources": [
@@ -759,14 +792,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-            "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Love Is Blind South Africa fuels debate over paying bride prices",
@@ -873,14 +898,6 @@
             "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Footage shows derailed carriages after fatal train crash in Egypt",
-            "summary": "At least seven people died when two trains collided, causing several carriages to derail and fall down an embankment.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "Africa: All of Africa Today - December 28, 2026",
             "summary": "[allAfrica]",
             "sources": [
@@ -895,6 +912,14 @@
                 "allafrica.com"
             ],
             "url": "https://allafrica.com/stories/202612280117.html"
+        },
+        {
+            "headline": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+            "summary": "[RFI] Sudan declared neighbouring Ethiopia an \"aggressor state\" on Sunday, accusing it of allowing cross-border attacks as thousands flee fighting that has raised fears of a new fr...",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202612280219.html"
         }
     ],
     "oceania": [
@@ -1025,6 +1050,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/videos/c6z9dk30880zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "NZ 'concerned' by strikes, warns against travel to Cuba",
+            "summary": "Peters said New Zealand was \"concerned by developments in Cuba and the risk of further escalation\".",
+            "sources": [
+                "rnz.co.nz"
+            ],
+            "url": "https://www.rnz.co.nz/news/political/3379277/nz-concerned-by-strikes-warns-against-travel-to-cuba"
         }
     ]
 }
