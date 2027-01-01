@@ -1,15 +1,15 @@
 {
     "_metadata": {
-        "last_updated": "2027-01-01 12:44:44 UTC"
+        "last_updated": "2027-01-01 22:13:42 UTC"
     },
     "globalOverview": [
         {
-            "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-            "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+            "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "In pictures: World rings in new year with spectacular celebrations",
@@ -18,6 +18,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+            "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -50,160 +58,152 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Fireworks, drones and bell tolling at new year celebrations across the world",
-            "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "'This is no way to live': Cubans call for change after US strikes",
-            "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Watch: On the ground in Cuba after US strikes",
-            "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
         }
     ],
     "north-america": [
         {
-            "headline": "Navy veteran dies nearly 2 years after alleged bus beatdown in another public transit killing in city",
-            "summary": "A North Carolina man faces a second-degree murder charge after Navy veteran James Markham Godfrey died two years after an alleged Charlotte bus assault.",
+            "headline": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+            "summary": "President Donald Trump touted Nicolás Maduro&apos;s capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year&apos;s video on Truth Social.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/navy-veteran-dies-nearly-2-years-after-alleged-bus-beatdown-another-public-transit-killing-city"
+            "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message"
         },
         {
-            "headline": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
-            "summary": "Janez Janša, who says he lived under communist rule firsthand, refuses to condemn Donald Trump&apos;s military strikes against Cuba as the EU urges restraint.",
+            "headline": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
+            "summary": "Stranding the jet and forcing nearly 200 people to evacuate, Pobeda Airlines Flight DP587&apos;s rear landing gear collapsed on touchdown at Khrabrovo Airport in Russia.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes"
+            "url": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way"
         },
         {
-            "headline": "Fox News Digital's News Quiz: January 1, 2027",
-            "summary": "From the Trump administration&apos;s military action in the Caribbean to a high-stakes Massachusetts murder retrial, see how closely you followed the news this week.",
+            "headline": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+            "summary": "Janeese Lewis George takes over Washington, D.C., as Muriel Bowser warns her &quot;conspiracy of good intentions&quot; could unravel the city&apos;s crime decline.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/lifestyle/fox-news-digitals-news-quiz-january-1-2027"
+            "url": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office"
         },
         {
-            "headline": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
-            "summary": "A petition urging Gina Hinojosa to pardon convicted killer Karmelo Anthony tops 35,000 signatures, and Rep. Brian Harrison calls the demand &quot;outrageous.&quot;",
+            "headline": "Utah's Jackson Bennee shares cool moment with cop at Winter Classic after whirlwind Fiesta Bowl",
+            "summary": "Jackson Bennee hadn&apos;t set foot in his house after the Utah Utes&apos; Fiesta Bowl win over the Miami Hurricanes before appearing at the NHL Winter Classic.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/us/karmelo-anthony-pardon-petition-fuels-texas-republican-warning-incoming-governor-crime-policies"
+            "url": "https://www.foxnews.com/outkick-sports/utah-jackson-bennee-shares-cool-moment-cop-winter-classic-whirlwind-fiesta-bowl"
         },
         {
-            "headline": "When did getting free money become politically incorrect?",
-            "summary": "You&apos;d eagerly accept a free Four Seasons stay or Pebble Beach round, yet Trump Accounts offering kids $1,000 sit unclaimed as some parents balk over politics.",
+            "headline": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
+            "summary": "President Donald Trump urged the Republican and Democratic Party to &quot;unify&quot; in his first Truth Social post of 2027, boasting a successful record in 2026.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/when-did-getting-free-money-become-politically-incorrect"
+            "url": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027"
         },
         {
-            "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-            "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA&apos;s readiness.",
+            "headline": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
+            "summary": "Jane Seymour credits Dick Van Dyke&apos;s optimism and gratitude for his longevity as the Hollywood icon turns 101, saying he always looks for the good.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china"
+            "url": "https://www.foxnews.com/entertainment/jane-seymour-credits-dick-van-dyke-101-aging-lesson-still-uses"
         },
         {
-            "headline": "How woke Hollywood intends to butcher the shows and movies you love",
-            "summary": "Henry Cavill headlines a &quot;Highlander&quot; remake in 2028 with Russell Crowe and Dave Bautista, as &quot;Miami Vice&quot; and &quot;How to Train Your Dragon 2&quot; loom.",
+            "headline": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry ahead of BYU vs Georgia",
+            "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for BYU vs Georgia in the Peach Bowl.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/opinion/how-woke-hollywood-intends-butcher-shows-movies-you-love"
+            "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-ahead-byu-vs-georgia"
         },
         {
-            "headline": "California Supreme Court blocks Newsom's death row clemency push",
-            "summary": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state&apos;s death row.",
+            "headline": "BetMGM bonus code FOXNEWS: Claim $1500 in First Bet Cover for the BYU vs Georgia Peach Bowl",
+            "summary": "BetMGM bonus code FOXNEWS unlocks First Bet Cover up to $1,500 for BYU vs Georgia in the Peach Bowl CFP quarterfinal on ABC and ESPN.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push"
+            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-byu-vs-georgia-peach-bowl"
         },
         {
-            "headline": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
-            "summary": "California Democratic Gov. Gavin Newsom opted into Trump&apos;s federal tax credit scholarship program for 2027, insisting the move is not a voucher.",
+            "headline": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena",
+            "summary": "The Rose Bowl Game is postponed for the first time ever as storms and flooding drench Pasadena, pushing Wake Forest vs. Texas to Saturday at 4 p.m. ET.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program"
+            "url": "https://www.foxnews.com/outkick-sports/rose-bowl-game-postponed-first-time-history-storms-flooding-hit-pasadena"
         },
         {
-            "headline": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
-            "summary": "Nirvana bassist Krist Novoselic said young Americans don&apos;t recall the fall of East Germany or the Soviet Union, blasting socialism as a &quot;hipster&quot; idea.",
+            "headline": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
+            "summary": "Jemele Hill pointed out that Caitlin Clark is about to play for her third coach in four seasons, a pace the Fever managed to keep up just fine without her.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/media/nirvana-co-founder-mocks-socialism-hipster-thing-us-activists-politicians"
+            "url": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer"
         },
         {
-            "headline": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
-            "summary": "Trinidad Chambliss closed his college career in dramatic fashion as No. 21 Ole Miss erased a 10-0 deficit against No. 12 USC in the Las Vegas Bowl for the win.",
+            "headline": "CeeDee Lamb not expected to clear concussion protocol as Cowboys aim to spoil Giants' NFC East title hopes",
+            "summary": "CeeDee Lamb is not expected to clear concussion protocol, Brian Schottenheimer said, leaving Dak Prescott and George Pickens to face the New York Giants.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/outkick-sports/no-21-ole-miss-rallies-early-double-digit-deficit-defeat-no-12-usc-las-vegas-bowl"
+            "url": "https://www.foxnews.com/outkick-sports/ceedee-lamb-not-expected-clear-concussion-protocol-cowboys-aim-spoil-giants-nfc-east-title-hopes"
         },
         {
-            "headline": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-            "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+            "headline": "Canada is the real trade bully — and K Street is helping it fight Trump",
+            "summary": "President Donald Trump hit Canada with 35% auto tariffs, but Canada&apos;s K Street lobbying army outspends Mexico, Japan and all 27 EU nations combined.",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+            "url": "https://www.foxnews.com/opinion/canada-real-trade-bully-k-street-helping-fight-trump"
         },
         {
-            "headline": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
-            "summary": "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
+            "headline": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
+            "summary": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was c...",
             "sources": [
                 "moxie.foxnews.com"
             ],
-            "url": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee"
+            "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says"
         },
         {
-            "headline": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
-            "summary": "Iran&apos;s military leaders say revenge for former Supreme Leader Ali Khamenei&apos;s killing is &quot;certain,&quot; warning U.S. strikes would trigger unlimited war.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off"
-        },
-        {
-            "headline": "Canada reviewing new U.S. tariff hikes, will not hesitate to act if implemented, Carney says",
+            "headline": "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss"
+        },
+        {
+            "headline": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+            "summary": "Minister for Canada-U.S. Trade Dominic LeBlanc made the remarks in an interview with CBC Power & Politics host David Cochrane, following U.S. President Donald Trump's announcement ...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss"
+        },
+        {
+            "headline": "B.C. premier says he supports expanding the use of involuntary care",
+            "summary": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent n...",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss"
         },
         {
             "headline": "Why Trump can't use the Venezuela model for regime change in Cuba",
-            "summary": "",
+            "summary": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in V...",
             "sources": [
                 "rss.cbc.ca"
             ],
             "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss"
+        },
+        {
+            "headline": "Ottawa mental health centre to expand use of metal detectors, security screening following nurse's fatal stabbing",
+            "summary": "The Royal Ottawa Mental Health Centre is expanding its use of metal detectors and security screening, days after a nurse was fatally stabbed inside.",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-announces-new-security-measures-following-nurse-s-fatal-stabbing-9.7478823?cmp=rss"
         },
         {
             "headline": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
@@ -214,28 +214,12 @@
             "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss"
         },
         {
-            "headline": "What the U.S. Protect College Sports Act means for Canadian athletes",
-            "summary": "U.S. President Donald Trump is expected to sign the Protect College Sports Act into law on Jan. 4, a bill he has supported previously that Congress passed recently and would impact...",
+            "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+            "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a  U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
             "sources": [
                 "rss.cbc.ca"
             ],
-            "url": "https://www.cbc.ca/sports/ncaa-protect-college-sports-act-explainer-9.7477519?cmp=rss"
-        },
-        {
-            "headline": "Canada tops Czechia 5-1 on New Year's Eve at world juniors",
-            "summary": "Maddox Schultz scored just over two minutes into the first period and added another late in the second as Canada defeated Czechia 5-1 to claim top spot in Group B at the world juni...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/canada/edmonton/canada-czechia-new-years-eve-world-juniors-hockey-9.7478054?cmp=rss"
-        },
-        {
-            "headline": "World welcomes 2027 with fireworks and celebration",
-            "summary": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. \nJan. 1 dawned first on Kiritimati (Christmas Island) an...",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss"
+            "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss"
         }
     ],
     "latin-america": [
@@ -284,44 +268,12 @@
     ],
     "south-asia": [
         {
-            "headline": "Government notifies Telecommunications Rules, 2026",
-            "summary": "The Telecommunications Act was passed by Parliament in 2023, replacing the Indian Telegraph Act, 1885",
+            "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+            "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
             "sources": [
                 "thehindu.com"
             ],
-            "url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece"
-        },
-        {
-            "headline": "‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service protest at Delhi’s Ramlila Maidan",
-            "summary": "At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many h...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
-        },
-        {
-            "headline": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
-            "summary": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to ...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece"
-        },
-        {
-            "headline": "BJP donations at ₹2,414 crore in 2025-26, over 18 times those of Congress",
-            "summary": "Donations to the BJP fell by over 60% from ₹6,074 crore in 2024-25, the year of the Lok Sabha polls, an analysis of the party's contribution report, made public by the Election Com...",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece"
-        },
-        {
-            "headline": "Coal India output rises 9% to 82.2 MT in December",
-            "summary": "Coal India has a production target of 815 MT for the ongoing fiscal.",
-            "sources": [
-                "thehindu.com"
-            ],
-            "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece"
+            "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
         }
     ],
     "europe": [
@@ -398,6 +350,14 @@
             "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
+            "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
+        },
+        {
             "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
             "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
             "sources": [
@@ -430,12 +390,20 @@
             "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-            "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+            "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+            "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrik...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "france24.com"
             ],
-            "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+        },
+        {
+            "headline": "Russia, Ukraine accuse each other of ceasefire violations",
+            "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six ci...",
+            "sources": [
+                "france24.com"
+            ],
+            "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
         },
         {
             "headline": "Six civilians killed in Ukraine truce",
@@ -454,46 +422,38 @@
             "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says"
         },
         {
-            "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-            "summary": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. F...",
+            "headline": "Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends",
+            "summary": "Authorities in Ukraine declared missile alerts in the capital Kyiv and other areas in northern and central regions within minutes of the expiry of a 48-hour New Year ceasefire that...",
             "sources": [
                 "france24.com"
             ],
             "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
         },
         {
-            "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-            "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of...",
+            "headline": "Law creating 'smoke-free generation' enters force in UK",
+            "summary": "A new law enters into force Friday across the UK aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes.",
             "sources": [
                 "france24.com"
             ],
-            "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-        },
-        {
-            "headline": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-            "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish Pres...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
-        },
-        {
-            "headline": "Women and the far right: A political backlash against feminism?",
-            "summary": "Once considered fringe concepts, populist and anti-feminist ideas are gaining ground, particularly among younger generations. This as women are leading some of the far right's bigg...",
-            "sources": [
-                "france24.com"
-            ],
-            "url": "https://www.france24.com/en/tv-shows/the-51/20261231-women-and-the-far-right-a-political-backlash-against-feminism"
+            "url": "https://www.france24.com/en/europe/20270101-law-creating-smoke-free-generation-enters-force-in-uk"
         }
     ],
     "middle-east": [
         {
-            "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-            "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+            "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+            "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+            "sources": [
+                "feeds.bbci.co.uk"
+            ],
+            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         },
         {
             "headline": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
@@ -638,14 +598,6 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-            "headline": "Iran killed her teenage daughter - now she is facing up to the regime",
-            "summary": "Samira's 16-year-old daughter Sevda was shot dead as they took part in mass protests in January.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss"
         }
     ],
     "africa": [
@@ -730,14 +682,6 @@
             "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-            "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-            "sources": [
-                "feeds.bbci.co.uk"
-            ],
-            "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
             "headline": "How a South African teenager ended up playing with England's 1966 winners",
             "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
             "sources": [
@@ -778,22 +722,6 @@
             "url": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Liberia: Liberia Held the Gavel as the United Nations Made History",
-            "summary": "[allAfrica] New York -- There are moments in the life of a nation when the significance is not immediately apparent. It sometimes takes the perspective of history to fully apprecia...",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202612310483.html"
-        },
-        {
-            "headline": "Africa: Antonio Guterres Bids Farewell As UN Chief",
-            "summary": "[Premium Times] Mr Guterres, who assumed office in January 2017, concluded his tenure on Thursday, amid growing geopolitical tensions, conflicts and worsening global inequalities.",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202701010024.html"
-        },
-        {
             "headline": "Nigeria: Funding Shifts, Disease Outbreaks, Labour Disputes Shape Nigeria's Health Sector in 2026",
             "summary": "[Premium Times] Health sector leaders who spoke to PREMIUM TIMES described the year as one of mixed developments, acknowledging progress in policy engagement and financing while ur...",
             "sources": [
@@ -802,12 +730,36 @@
             "url": "https://allafrica.com/stories/202701010014.html"
         },
         {
-            "headline": "Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business",
-            "summary": "[InfoWire] African countries are actively building out international payment infrastructure that makes use of digital financial instruments, a trend gaining weight as the continent...",
+            "headline": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
+            "summary": "[State Department] The following statement is released, further to the meeting of the Ceasefire Oversight and Verification Mechanism (COVM) held on 24 December 2026, by the represe...",
             "sources": [
                 "allafrica.com"
             ],
-            "url": "https://allafrica.com/stories/202612280257.html"
+            "url": "https://allafrica.com/stories/202701010196.html"
+        },
+        {
+            "headline": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
+            "summary": "[African Union] Addis Ababa -- The Chairperson of the African Union Commission, H.E. Mahmoud Ali Youssouf, welcomes the joint announcement by the Government of the Democratic Repub...",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202701010197.html"
+        },
+        {
+            "headline": "Nigeria: 2027 - Atiku Abandoned By Adamawa Leaders, Lacks Capacity to Lead Nigeria - Shettima",
+            "summary": "[Premium Times] \"Somebody who cannot manage one state out of 36 states of the federation, how can he manage a nation of 250 million people?\"",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202701010015.html"
+        },
+        {
+            "headline": "Nigeria: CJN Urges Judges to Resist Political Pressure Ahead of 2027 Elections",
+            "summary": "[Premium Times] \"Our allegiance must remain exclusively to the Constitution, the law and the demands of justice,\" the CJN warned Nigerian judges in New Year message on Thursday.",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202701010012.html"
         }
     ],
     "oceania": [
