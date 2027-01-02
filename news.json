@@ -1,66 +1,234 @@
 {
     "_metadata": {
-        "last_updated": "2027-01-01 22:13:42 UTC"
+        "last_updated": "2027-01-02 06:01:14 UTC"
     },
     "globalOverview": [
         {
-            "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-            "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+            "headline": "The tour guides who open the UN’s doors to the world",
+            "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2027/01/1169095"
         },
         {
-            "headline": "In pictures: World rings in new year with spectacular celebrations",
-            "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+            "headline": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+            "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination off...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169098"
         },
         {
-            "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-            "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+            "headline": "Gaza and West Bank: Palestinians still facing death and violence",
+            "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza an...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169096"
         },
         {
-            "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+            "headline": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+            "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committe...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169093"
         },
         {
-            "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-            "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+            "headline": "Refugee and migrant deaths at sea rise despite fewer crossings",
+            "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, ...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169092"
         },
         {
-            "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
-            "summary": "The latest attacks have drawn condemnation from countries around the world.",
+            "headline": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+            "summary": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at...",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169091"
         },
         {
-            "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-            "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+            "headline": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+            "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
             "sources": [
-                "feeds.bbci.co.uk"
+                "news.un.org"
             ],
-            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169089"
+        },
+        {
+            "headline": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+            "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an en...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
+        },
+        {
+            "headline": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+            "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN mi...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
+        },
+        {
+            "headline": "Sudan: WFP reaches fewer people as funding falls short",
+            "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tues...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+        },
+        {
+            "headline": "Security Council LIVE: US attack on Cuba",
+            "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on ...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+        },
+        {
+            "headline": "Haitians want ‘future with hope’: UN deputy chief",
+            "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a co...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169084"
+        },
+        {
+            "headline": "Afghanistan faces deepening humanitarian crisis in 2027",
+            "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+        },
+        {
+            "headline": "US military attack on Cuba violates international law says UN chief",
+            "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+        },
+        {
+            "headline": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+            "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Mond...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+        },
+        {
+            "headline": "UN envoy urges stronger protection for children caught in armed conflict",
+            "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children an...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
+        },
+        {
+            "headline": "12 reasons to be optimistic about global health in 2027",
+            "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+        },
+        {
+            "headline": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+            "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+        },
+        {
+            "headline": "Escalating violence forces thousands to flee in Sudan",
+            "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those area...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+        },
+        {
+            "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+            "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis push...",
+            "sources": [
+                "news.un.org"
+            ],
+            "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
         }
     ],
     "north-america": [
+        {
+            "headline": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+            "summary": "Saeed Jalili, Iran&apos;s former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes"
+        },
+        {
+            "headline": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+            "summary": "Donald Trump says the Iran campaign is &quot;not finished by a long shot&quot; as the U.S. drops the MOAB, the &quot;mother of all bombs,&quot; in a dramatic escalation.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over"
+        },
+        {
+            "headline": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+            "summary": "Communist groups pivoted from &quot;HANDS OFF CUBA!&quot; to &quot;HANDS OFF IRAN!&quot; just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes"
+        },
+        {
+            "headline": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+            "summary": "Intelligence on Iran&apos;s chemical weapons push and IRGC orders to weaponize agents drove Donald Trump&apos;s renewed strikes, officials say, with no end date set.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes"
+        },
+        {
+            "headline": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+            "summary": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart&apos;s team now eyeing a Miami semifinal.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/outkick-sports/georgia-didnt-even-need-perfect-crush-byus-playoff-dreams-should-terrify-everyone-left"
+        },
+        {
+            "headline": "Democrats furious, promise swift response after Trump renews Iran strikes",
+            "summary": "Donald Trump&apos;s new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
+        },
+        {
+            "headline": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+            "summary": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings"
+        },
+        {
+            "headline": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+            "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+            "sources": [
+                "moxie.foxnews.com"
+            ],
+            "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
+        },
         {
             "headline": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
             "summary": "President Donald Trump touted Nicolás Maduro&apos;s capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year&apos;s video on Truth Social.",
@@ -86,92 +254,20 @@
             "url": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office"
         },
         {
-            "headline": "Utah's Jackson Bennee shares cool moment with cop at Winter Classic after whirlwind Fiesta Bowl",
-            "summary": "Jackson Bennee hadn&apos;t set foot in his house after the Utah Utes&apos; Fiesta Bowl win over the Miami Hurricanes before appearing at the NHL Winter Classic.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-sports/utah-jackson-bennee-shares-cool-moment-cop-winter-classic-whirlwind-fiesta-bowl"
-        },
-        {
-            "headline": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
-            "summary": "President Donald Trump urged the Republican and Democratic Party to &quot;unify&quot; in his first Truth Social post of 2027, boasting a successful record in 2026.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/media/donald-trump-rings-new-year-calling-democrats-republicans-unify-2027"
-        },
-        {
-            "headline": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
-            "summary": "Jane Seymour credits Dick Van Dyke&apos;s optimism and gratitude for his longevity as the Hollywood icon turns 101, saying he always looks for the good.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/entertainment/jane-seymour-credits-dick-van-dyke-101-aging-lesson-still-uses"
-        },
-        {
-            "headline": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry ahead of BYU vs Georgia",
-            "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for BYU vs Georgia in the Peach Bowl.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-ahead-byu-vs-georgia"
-        },
-        {
-            "headline": "BetMGM bonus code FOXNEWS: Claim $1500 in First Bet Cover for the BYU vs Georgia Peach Bowl",
-            "summary": "BetMGM bonus code FOXNEWS unlocks First Bet Cover up to $1,500 for BYU vs Georgia in the Peach Bowl CFP quarterfinal on ABC and ESPN.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-byu-vs-georgia-peach-bowl"
-        },
-        {
-            "headline": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena",
-            "summary": "The Rose Bowl Game is postponed for the first time ever as storms and flooding drench Pasadena, pushing Wake Forest vs. Texas to Saturday at 4 p.m. ET.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-sports/rose-bowl-game-postponed-first-time-history-storms-flooding-hit-pasadena"
-        },
-        {
-            "headline": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
-            "summary": "Jemele Hill pointed out that Caitlin Clark is about to play for her third coach in four seasons, a pace the Fever managed to keep up just fine without her.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer"
-        },
-        {
-            "headline": "CeeDee Lamb not expected to clear concussion protocol as Cowboys aim to spoil Giants' NFC East title hopes",
-            "summary": "CeeDee Lamb is not expected to clear concussion protocol, Brian Schottenheimer said, leaving Dak Prescott and George Pickens to face the New York Giants.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/outkick-sports/ceedee-lamb-not-expected-clear-concussion-protocol-cowboys-aim-spoil-giants-nfc-east-title-hopes"
-        },
-        {
-            "headline": "Canada is the real trade bully — and K Street is helping it fight Trump",
-            "summary": "President Donald Trump hit Canada with 35% auto tariffs, but Canada&apos;s K Street lobbying army outspends Mexico, Japan and all 27 EU nations combined.",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/opinion/canada-real-trade-bully-k-street-helping-fight-trump"
-        },
-        {
-            "headline": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
-            "summary": "Members of the Fire Department of New York City responded to the scene of a box truck explosion in Manhattan on Friday. At least eight people were injured in blast police say was c...",
-            "sources": [
-                "moxie.foxnews.com"
-            ],
-            "url": "https://www.foxnews.com/us/3-injured-after-reported-box-truck-explosion-manhattan-fdny-says"
-        },
-        {
             "headline": "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
             "summary": "",
             "sources": [
                 "rss.cbc.ca"
             ],
             "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss"
+        },
+        {
+            "headline": "Thousands of registered swimmers break English Bay Polar Bear Swim record set in 2025",
+            "summary": "A record-setting number of people flocked to the shores of English Bay in Vancouver, chanting “polar bear” before dashing and diving into the frigid waters to ring in the new year....",
+            "sources": [
+                "rss.cbc.ca"
+            ],
+            "url": "https://www.cbc.ca/news/canada/british-columbia/polar-bear-swim-vancouver-2027-9.7479157?cmp=rss"
         },
         {
             "headline": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
@@ -212,17 +308,17 @@
                 "rss.cbc.ca"
             ],
             "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss"
-        },
-        {
-            "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-            "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a  U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
-            "sources": [
-                "rss.cbc.ca"
-            ],
-            "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss"
         }
     ],
     "latin-america": [
+        {
+            "headline": "Maduro was set to remove Delcy Rodríguez two days after the operation that ousted him",
+            "summary": "\n\t   \t      \n\t         Nicolás Maduro had planned to dismiss Delcy Rodríguez as vice-president on Monday 5 January 2026, according to two sources close to Venezuela's current actin...",
+            "sources": [
+                "mercopress.com"
+            ],
+            "url": "https://en.mercopress.com/2027/01/02/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-operation-that-ousted-him?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
         {
             "headline": "Argentine film-maker's 'The Victors' portrays Falkland Islanders as they are",
             "summary": "\n\t   \t      \n\t         Argentine documentary-maker Pablo Aparo has spent eight years on Los Vencedores (The Victors), a 99-minute film that sets out to show his compatriots who act...",
@@ -230,22 +326,6 @@
                 "mercopress.com"
             ],
             "url": "https://en.mercopress.com/2026/12/30/argentine-film-maker-s-the-victors-portrays-falkland-islanders-as-they-are?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Key dates and figures for Falklands oil as Sea Lion heads towards first oil in 2028",
-            "summary": "\n\t   \t      \n\t         The Falkland Islands enter 2027 with their first offshore oil development under construction and renewed exploration activity around the archipelago. The Sea...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/29/key-dates-and-figures-for-falklands-oil-as-sea-lion-heads-towards-first-oil-in-2028?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-        },
-        {
-            "headline": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
-            "summary": "\n\t   \t      \n\t         The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condem...",
-            "sources": [
-                "mercopress.com"
-            ],
-            "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
         }
     ],
     "east-asia": [
@@ -267,6 +347,30 @@
         }
     ],
     "south-asia": [
+        {
+            "headline": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+            "summary": "The death toll from a series of avalanches across Jammu and Kashmir and Ladakh has risen to 72, with 10 people still missing. Rescue teams are battling heavy snow and difficult ter...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece"
+        },
+        {
+            "headline": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+            "summary": "Air India Express, which has significant operations to Gulf countries, said in a post on X that some of its flights to and from the region may be delayed, rerouted or cancelled",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
+        },
+        {
+            "headline": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+            "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise...",
+            "sources": [
+                "thehindu.com"
+            ],
+            "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece"
+        },
         {
             "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
             "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
@@ -440,7 +544,7 @@
     ],
     "middle-east": [
         {
-            "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+            "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
             "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
             "sources": [
                 "feeds.bbci.co.uk"
@@ -448,8 +552,8 @@
             "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         },
         {
-            "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-            "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+            "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+            "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
             "sources": [
                 "feeds.bbci.co.uk"
             ],
@@ -722,20 +826,20 @@
             "url": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_medium=RSS&at_campaign=rss"
         },
         {
+            "headline": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+            "summary": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an ag...",
+            "sources": [
+                "allafrica.com"
+            ],
+            "url": "https://allafrica.com/stories/202701020001.html"
+        },
+        {
             "headline": "Nigeria: Funding Shifts, Disease Outbreaks, Labour Disputes Shape Nigeria's Health Sector in 2026",
             "summary": "[Premium Times] Health sector leaders who spoke to PREMIUM TIMES described the year as one of mixed developments, acknowledging progress in policy engagement and financing while ur...",
             "sources": [
                 "allafrica.com"
             ],
             "url": "https://allafrica.com/stories/202701010014.html"
-        },
-        {
-            "headline": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
-            "summary": "[State Department] The following statement is released, further to the meeting of the Ceasefire Oversight and Verification Mechanism (COVM) held on 24 December 2026, by the represe...",
-            "sources": [
-                "allafrica.com"
-            ],
-            "url": "https://allafrica.com/stories/202701010196.html"
         },
         {
             "headline": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
@@ -874,6 +978,14 @@
                 "feeds.bbci.co.uk"
             ],
             "url": "https://www.bbc.co.uk/news/videos/c6z9dk30880zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+            "headline": "New Zealanders unable to leave Iran urged to shelter in place",
+            "summary": "A small number of New Zealand diplomats are in Iran, acting Minister of Foreign Affairs Winston Peters says.",
+            "sources": [
+                "rnz.co.nz"
+            ],
+            "url": "https://www.rnz.co.nz/news/emergency/3404459/new-zealanders-unable-to-leave-iran-urged-to-shelter-in-place"
         }
     ]
 }
